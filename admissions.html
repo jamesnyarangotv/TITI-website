@@ -3,8 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Admissions | Tahidi International Training Institute</title>
-<meta name="description" content="Admissions, entry requirements, documents, intakes and application information at Tahidi International Training Institute.">
+
+<title>Admissions | Tahidi International Training Institute (TITI)</title>
+
+<meta name="description" content="Explore admissions at Tahidi International Training Institute (TITI), including entry requirements, required documents, January, May and August intakes, fees and online applications in Busia, Uganda.">
+
+<meta name="theme-color" content="#FFFFFF">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.titi.ac.ug/admissions.html">
+
+<!-- OFFICIAL TITI FAVICON AND LOGO -->
+<link rel="icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
+<link rel="shortcut icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
+<link rel="apple-touch-icon" href="https://www.titi.ac.ug/BYE.png">
+
+<!-- SOCIAL SHARING -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tahidi International Training Institute">
+<meta property="og:title" content="Admissions | Tahidi International Training Institute (TITI)">
+<meta property="og:description" content="Find admission requirements, application documents, intakes and application guidance at TITI, Busia, Uganda.">
+<meta property="og:url" content="https://www.titi.ac.ug/admissions.html">
+<meta property="og:image" content="https://www.titi.ac.ug/BYE.png">
+<meta property="og:image:alt" content="Official TITI logo">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Admissions | TITI">
+<meta name="twitter:description" content="Start your academic and professional journey at Tahidi International Training Institute.">
+<meta name="twitter:image" content="https://www.titi.ac.ug/BYE.png">
+
+<!-- GOOGLE ORGANISATION IDENTITY -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": "https://www.titi.ac.ug/#organization",
+  "name": "Tahidi International Training Institute",
+  "alternateName": "TITI",
+  "url": "https://www.titi.ac.ug/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.titi.ac.ug/BYE.png"
+  },
+  "image": "https://www.titi.ac.ug/BYE.png",
+  "description": "Tahidi International Training Institute (TITI) provides education and professional training in Nangwe, Busia, Uganda.",
+  "telephone": "+256776433303",
+  "email": "tahidiinternationalinstitute@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nangwe, near Bilal High School",
+    "addressLocality": "Busia",
+    "addressRegion": "Eastern Region",
+    "addressCountry": "UG"
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1309,10 +1361,13 @@ Contact Tahidi International Training Institute through its official communicati
 <div class="information-box">
 
 <h3>INSTITUTE</h3>
-<p><strong>TAHIDI INTERNATIONAL TRAINING INSTITUTE</strong></p>
+<p><strong>TAHIDI INTERNATIONAL TRAINING INSTITUTE (TITI)</strong></p>
+
+<h3>LOCATION</h3>
+<p><strong>Nangwe, near Bilal High School, Busia, Uganda</strong></p>
 
 <h3>TELEPHONE NUMBER</h3>
-<p><strong><a href="tel:+25677643303">+25677643303</a></strong></p>
+<p><strong><a href="tel:+256776433303">+256 776 433303</a></strong></p>
 
 <h3>EMAIL</h3>
 <p>
@@ -1321,6 +1376,11 @@ Contact Tahidi International Training Institute through its official communicati
 tahidiinternationalinstitute@gmail.com
 </a>
 </strong>
+</p>
+
+<h3>OFFICIAL WEBSITE</h3>
+<p>
+<strong><a href="https://www.titi.ac.ug/">www.titi.ac.ug</a></strong>
 </p>
 
 </div>
@@ -1347,7 +1407,9 @@ Applicants are encouraged to confirm programme availability, admission requireme
 
 <div class="footer-about">
 
-<img src="BYE.png" alt="Tahidi International Training Institute Logo" class="footer-logo">
+<a href="index.html">
+<img src="BYE.png" alt="Official Tahidi International Training Institute Logo" class="footer-logo">
+</a>
 
 <p>
 Tahidi International Training Institute is committed to providing academic, technical and professional training opportunities that prepare learners for personal growth and the world of work.
@@ -1393,8 +1455,8 @@ Tahidi International Training Institute is committed to providing academic, tech
 
 <div class="footer-bottom">
 © <span id="footer-year"></span>
-<strong>TAHIDI INTERNATIONAL TRAINING INSTITUTE.</strong>
-All Rights Reserved.
+<strong>TAHIDI INTERNATIONAL TRAINING INSTITUTE (TITI).</strong>
+All Rights Reserved. | BREAKING THE LIMITS
 </div>
 
 </div>
@@ -1404,40 +1466,42 @@ All Rights Reserved.
 
 /* FOOTER YEAR */
 
-document.getElementById('footer-year').textContent=
+document.getElementById('footer-year').textContent =
 new Date().getFullYear();
 
 /* MOBILE NAVIGATION */
 
-const menuToggle=document.getElementById('menuToggle');
-const mainNav=document.getElementById('mainNav');
+const menuToggle = document.getElementById('menuToggle');
+const mainNav = document.getElementById('mainNav');
 
-menuToggle.addEventListener('click',()=>{
+menuToggle.addEventListener('click', () => {
 
 mainNav.classList.toggle('open');
 
-const isOpen=mainNav.classList.contains('open');
+const isOpen = mainNav.classList.contains('open');
 
-menuToggle.setAttribute('aria-expanded',isOpen);
+menuToggle.setAttribute('aria-expanded', isOpen);
 menuToggle.setAttribute(
 'aria-label',
-isOpen?'Close navigation':'Open navigation'
+isOpen ? 'Close navigation' : 'Open navigation'
 );
+
+menuToggle.textContent = isOpen ? '✕' : '☰';
 
 });
 
 /* DROPDOWN MENUS */
 
-const aboutMenu=document.getElementById('aboutMenu');
-const aboutToggle=document.getElementById('aboutToggle');
+const aboutMenu = document.getElementById('aboutMenu');
+const aboutToggle = document.getElementById('aboutToggle');
 
-const programmeMenu=document.getElementById('programmeMenu');
-const programmeToggle=document.getElementById('programmeToggle');
+const programmeMenu = document.getElementById('programmeMenu');
+const programmeToggle = document.getElementById('programmeToggle');
 
-const admissionsMenu=document.getElementById('admissionsMenu');
-const admissionsToggle=document.getElementById('admissionsToggle');
+const admissionsMenu = document.getElementById('admissionsMenu');
+const admissionsToggle = document.getElementById('admissionsToggle');
 
-aboutToggle.addEventListener('click',()=>{
+aboutToggle.addEventListener('click', () => {
 aboutMenu.classList.toggle('open');
 aboutToggle.setAttribute(
 'aria-expanded',
@@ -1445,7 +1509,7 @@ aboutMenu.classList.contains('open')
 );
 });
 
-programmeToggle.addEventListener('click',()=>{
+programmeToggle.addEventListener('click', () => {
 programmeMenu.classList.toggle('open');
 programmeToggle.setAttribute(
 'aria-expanded',
@@ -1453,7 +1517,7 @@ programmeMenu.classList.contains('open')
 );
 });
 
-admissionsToggle.addEventListener('click',()=>{
+admissionsToggle.addEventListener('click', () => {
 admissionsMenu.classList.toggle('open');
 admissionsToggle.setAttribute(
 'aria-expanded',
@@ -1463,9 +1527,9 @@ admissionsMenu.classList.contains('open')
 
 /* CLOSE MENUS AFTER NAVIGATION */
 
-document.querySelectorAll('#mainNav a').forEach(link=>{
+document.querySelectorAll('#mainNav a').forEach(link => {
 
-link.addEventListener('click',()=>{
+link.addEventListener('click', () => {
 
 mainNav.classList.remove('open');
 
@@ -1473,12 +1537,13 @@ programmeMenu.classList.remove('open');
 admissionsMenu.classList.remove('open');
 aboutMenu.classList.remove('open');
 
-menuToggle.setAttribute('aria-expanded','false');
-menuToggle.setAttribute('aria-label','Open navigation');
+menuToggle.setAttribute('aria-expanded', 'false');
+menuToggle.setAttribute('aria-label', 'Open navigation');
+menuToggle.textContent = '☰';
 
-programmeToggle.setAttribute('aria-expanded','false');
-admissionsToggle.setAttribute('aria-expanded','false');
-aboutToggle.setAttribute('aria-expanded','false');
+programmeToggle.setAttribute('aria-expanded', 'false');
+admissionsToggle.setAttribute('aria-expanded', 'false');
+aboutToggle.setAttribute('aria-expanded', 'false');
 
 });
 
@@ -1486,92 +1551,92 @@ aboutToggle.setAttribute('aria-expanded','false');
 
 /* CLOSE DROPDOWNS WHEN CLICKING OUTSIDE */
 
-document.addEventListener('click',event=>{
+document.addEventListener('click', event => {
 
-if(!programmeMenu.contains(event.target)){
+if (!programmeMenu.contains(event.target)) {
 programmeMenu.classList.remove('open');
-programmeToggle.setAttribute('aria-expanded','false');
+programmeToggle.setAttribute('aria-expanded', 'false');
 }
 
-if(!admissionsMenu.contains(event.target)){
+if (!admissionsMenu.contains(event.target)) {
 admissionsMenu.classList.remove('open');
-admissionsToggle.setAttribute('aria-expanded','false');
+admissionsToggle.setAttribute('aria-expanded', 'false');
 }
 
-if(!aboutMenu.contains(event.target)){
+if (!aboutMenu.contains(event.target)) {
 aboutMenu.classList.remove('open');
-aboutToggle.setAttribute('aria-expanded','false');
+aboutToggle.setAttribute('aria-expanded', 'false');
 }
 
 });
 
 /* ADMISSIONS INFORMATION NAVIGATION */
 
-const home=document.getElementById('admissionsHome');
+const home = document.getElementById('admissionsHome');
 
-const views=[
+const views = [
 ...document.querySelectorAll('.detail-view')
 ];
 
-const validViews=[
+const validViews = [
 'requirements',
 'documents',
 'intakes',
 'enquiries'
 ];
 
-function showHome(push=true){
+function showHome(push = true) {
 
-views.forEach(view=>{
+views.forEach(view => {
 view.classList.remove('active');
 });
 
-home.style.display='block';
+home.style.display = 'block';
 
-if(push){
-history.pushState(null,'',location.pathname);
+if (push) {
+history.pushState(null, '', location.pathname);
 }
 
 window.scrollTo({
-top:0,
-behavior:'smooth'
+top: 0,
+behavior: 'smooth'
 });
 
 }
 
-function showView(id,push=true){
+function showView(id, push = true) {
 
-const view=document.getElementById(id);
+const view = document.getElementById(id);
 
-if(!view || !validViews.includes(id)){
+if (!view || !validViews.includes(id)) {
 showHome(push);
 return;
 }
 
-home.style.display='none';
+home.style.display = 'none';
 
-views.forEach(item=>{
+views.forEach(item => {
 item.classList.remove('active');
 });
 
 view.classList.add('active');
 
-if(push){
-history.pushState(null,'','#'+id);
+if (push) {
+history.pushState(null, '', '#' + id);
 }
 
 window.scrollTo({
-top:0,
-behavior:'smooth'
+top: 0,
+behavior: 'smooth'
 });
 
 }
 
 /* MAIN ADMISSIONS INFORMATION LINKS */
 
-document.querySelectorAll('[data-view-link]').forEach(link=>{
+document.querySelectorAll('[data-view-link]').forEach(link => {
 
-link.addEventListener('click',event=>{
+link.addEventListener('click', event => {
 
 event.preventDefault();
 
@@ -1583,45 +1648,43 @@ showView(link.dataset.viewLink);
 
 /* BACK TO ADMISSIONS BUTTON */
 
-document.querySelectorAll('[data-back]').forEach(button=>{
+document.querySelectorAll('[data-back]').forEach(button => {
 
-button.addEventListener('click',()=>showHome());
+button.addEventListener('click', () => showHome());
 
 });
 
 /* READ URL HASH AND DISPLAY CORRECT SECTION */
 
-function routeHash(){
+function routeHash() {
 
-const id=location.hash.slice(1);
+const id = location.hash.slice(1);
 
-if(validViews.includes(id)){
-showView(id,false);
-}else{
+if (validViews.includes(id)) {
+showView(id, false);
+} else {
 
-views.forEach(view=>{
+views.forEach(view => {
 view.classList.remove('active');
 });
 
-home.style.display='block';
+home.style.display = 'block';
 
-if(id==='admissions'||!id){
-window.scrollTo(0,0);
+if (id === 'admissions' || !id) {
+window.scrollTo(0, 0);
 }
 
 }
 
 }
 
-/* NAVIGATION FIX */
+/* BROWSER NAVIGATION */
 
-window.addEventListener('popstate',routeHash);
+window.addEventListener('popstate', routeHash);
+window.addEventListener('hashchange', routeHash);
+window.addEventListener('DOMContentLoaded', routeHash);
 
-window.addEventListener('hashchange',routeHash);
-
-window.addEventListener('DOMContentLoaded',routeHash);
-
-/* ALSO INITIALISE IF THE PAGE HAS ALREADY LOADED */
+/* INITIALISE PAGE */
 
 routeHash();
 
