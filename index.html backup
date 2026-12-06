@@ -3,8 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title> TITI </title>
-<meta name="description" content="Tahidi International Training Institute – Breaking the Limits. Quality education and professional training in Nangwe, Busia, Uganda.">
+
+<title>Tahidi International Training Institute | TITI</title>
+
+<meta name="description" content="Tahidi International Training Institute (TITI) is an education and professional training institution in Nangwe, Busia, Uganda. BREAKING THE LIMITS.">
+<meta name="author" content="Tahidi International Training Institute">
+<meta name="theme-color" content="#7A1220">
+
+<link rel="canonical" href="https://www.titi.ac.ug/">
+
+<!-- OFFICIAL TITI WEBSITE ICON -->
+<link rel="icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
+<link rel="shortcut icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
+<link rel="apple-touch-icon" href="https://www.titi.ac.ug/BYE.png">
+
+<!-- SOCIAL SHARING IDENTITY -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tahidi International Training Institute">
+<meta property="og:title" content="Tahidi International Training Institute | TITI">
+<meta property="og:description" content="BREAKING THE LIMITS. Quality education and professional training in Busia, Uganda.">
+<meta property="og:url" content="https://www.titi.ac.ug/">
+<meta property="og:image" content="https://www.titi.ac.ug/BYE.png">
+<meta property="og:image:alt" content="Official Tahidi International Training Institute logo">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Tahidi International Training Institute | TITI">
+<meta name="twitter:description" content="BREAKING THE LIMITS. Quality education and professional training in Busia, Uganda.">
+<meta name="twitter:image" content="https://www.titi.ac.ug/BYE.png">
+
+<!-- OFFICIAL TITI ORGANISATION IDENTITY FOR SEARCH ENGINES -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": "https://www.titi.ac.ug/#organization",
+  "name": "Tahidi International Training Institute",
+  "alternateName": "TITI",
+  "url": "https://www.titi.ac.ug/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.titi.ac.ug/BYE.png"
+  },
+  "image": "https://www.titi.ac.ug/BYE.png",
+  "description": "Tahidi International Training Institute provides quality education and professional training in Nangwe, Busia, Uganda.",
+  "telephone": "+256776433303",
+  "email": "tahidiinternationalinstitute@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nangwe, near Bila High School",
+    "addressLocality": "Nangwe",
+    "addressRegion": "Busia",
+    "addressCountry": "UG"
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,451 +83,129 @@ a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
 button{font-family:'Jost',sans-serif}
 .container{width:min(1180px,92%);margin:auto}
-
-.topbar{
-background:var(--navy-dark);color:#fff;padding:8px 12px;
-font-size:12px;text-align:center;letter-spacing:1.1px;font-weight:700;
-}
-
-/* HEADER */
-
-header{
-background:#FFFFFF;box-shadow:0 4px 18px rgba(0,0,0,.07);
-position:sticky;top:0;z-index:1000;border-bottom:3px solid var(--maroon);
-}
-.container.header-inner{
-width:min(1500px,94%);min-height:94px;margin:0 auto;
-display:flex;align-items:center;justify-content:space-between;
-gap:clamp(12px,1.5vw,24px);flex-wrap:nowrap;
-}
+.topbar{background:var(--navy-dark);color:#fff;padding:8px 12px;font-size:12px;text-align:center;letter-spacing:1.1px;font-weight:700}
+header{background:#FFFFFF;box-shadow:0 4px 18px rgba(0,0,0,.07);position:sticky;top:0;z-index:1000;border-bottom:3px solid var(--maroon)}
+.container.header-inner{width:min(1500px,94%);min-height:94px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:clamp(12px,1.5vw,24px);flex-wrap:nowrap}
 .brand{display:flex;align-items:center;justify-content:flex-start;flex-shrink:0;white-space:nowrap;margin:0}
 .brand img{width:145px;height:78px;object-fit:contain;object-position:center}
-nav{
-display:flex;align-items:center;justify-content:space-between;
-gap:clamp(7px,.85vw,14px);flex:1;min-width:0;margin-left:auto;
-flex-wrap:nowrap;white-space:nowrap;
-}
-nav a,nav button.nav-link{
-color:#111;font-size:clamp(11px,.91vw,14px);font-weight:800;
-letter-spacing:.15px;text-transform:uppercase;white-space:nowrap;
-flex-shrink:0;padding:12px 0;transition:.25s;
-}
+nav{display:flex;align-items:center;justify-content:space-between;gap:clamp(7px,.85vw,14px);flex:1;min-width:0;margin-left:auto;flex-wrap:nowrap;white-space:nowrap}
+nav a,nav button.nav-link{color:#111;font-size:clamp(11px,.91vw,14px);font-weight:800;letter-spacing:.15px;text-transform:uppercase;white-space:nowrap;flex-shrink:0;padding:12px 0;transition:.25s}
 nav a:hover,nav button.nav-link:hover,nav a.active{color:var(--maroon)}
-nav button.nav-link{
-border:0;background:transparent;cursor:pointer;
-display:flex;align-items:center;gap:5px;
-}
+nav button.nav-link{border:0;background:transparent;cursor:pointer;display:flex;align-items:center;gap:5px}
 .dropdown-arrow{font-size:11px;transition:transform .25s}
-.programme-menu.open .dropdown-arrow,
-.admissions-menu.open .dropdown-arrow,
-.about-menu.open .dropdown-arrow,
-.news-menu.open .dropdown-arrow{transform:rotate(180deg)}
-.programme-menu,.admissions-menu,.about-menu{
-position:relative;display:flex;align-items:center;flex-shrink:0;
-}
-
-/* NEWS NAVIGATION */
-
-.news-menu{
-position:relative;
-display:flex;
-align-items:center;
-flex-shrink:0;
-gap:5px;
-}
+.programme-menu.open .dropdown-arrow,.admissions-menu.open .dropdown-arrow,.about-menu.open .dropdown-arrow,.news-menu.open .dropdown-arrow{transform:rotate(180deg)}
+.programme-menu,.admissions-menu,.about-menu{position:relative;display:flex;align-items:center;flex-shrink:0}
+.news-menu{position:relative;display:flex;align-items:center;flex-shrink:0;gap:5px}
 .news-main-link{display:inline-flex;align-items:center}
 .news-toggle{padding:12px 2px!important}
-.news-submenu{
-display:none;
-position:absolute;
-top:100%;
-left:-15px;
-min-width:235px;
-background:#fff;
-padding:9px 0;
-border-top:4px solid var(--gold);
-border-radius:0 0 7px 7px;
-box-shadow:0 12px 28px rgba(0,0,0,.2);
-z-index:1100;
-white-space:normal;
-}
-.news-menu:hover .news-submenu,
-.news-menu:focus-within .news-submenu,
-.news-menu.open .news-submenu{display:block}
-.news-submenu a{
-display:block;
-padding:11px 18px;
-font-size:13px;
-font-weight:700;
-color:var(--navy);
-border-bottom:1px solid #edf0f4;
-text-transform:none;
-}
+.news-submenu{display:none;position:absolute;top:100%;left:-15px;min-width:235px;background:#fff;padding:9px 0;border-top:4px solid var(--gold);border-radius:0 0 7px 7px;box-shadow:0 12px 28px rgba(0,0,0,.2);z-index:1100;white-space:normal}
+.news-menu:hover .news-submenu,.news-menu:focus-within .news-submenu,.news-menu.open .news-submenu{display:block}
+.news-submenu a{display:block;padding:11px 18px;font-size:13px;font-weight:700;color:var(--navy);border-bottom:1px solid #edf0f4;text-transform:none}
 .news-submenu a:last-child{border-bottom:0}
-.news-submenu a:hover{
-background:#F1F4F8;
-color:var(--maroon);
-padding-left:23px;
-}
-
-/* EXISTING DROPDOWNS */
-
-.programme-submenu,.admissions-submenu,.about-submenu{
-display:none;position:absolute;top:100%;left:-15px;min-width:235px;
-background:#fff;padding:9px 0;border-top:4px solid var(--gold);
-border-radius:0 0 7px 7px;box-shadow:0 12px 28px rgba(0,0,0,.2);
-z-index:1100;white-space:normal;
-}
-.programme-menu:hover .programme-submenu,
-.programme-menu:focus-within .programme-submenu,
-.programme-menu.open .programme-submenu,
-.admissions-menu:hover .admissions-submenu,
-.admissions-menu:focus-within .admissions-submenu,
-.admissions-menu.open .admissions-submenu,
-.about-menu:hover .about-submenu,
-.about-menu:focus-within .about-submenu,
-.about-menu.open .about-submenu{display:block}
+.news-submenu a:hover{background:#F1F4F8;color:var(--maroon);padding-left:23px}
+.programme-submenu,.admissions-submenu,.about-submenu{display:none;position:absolute;top:100%;left:-15px;min-width:235px;background:#fff;padding:9px 0;border-top:4px solid var(--gold);border-radius:0 0 7px 7px;box-shadow:0 12px 28px rgba(0,0,0,.2);z-index:1100;white-space:normal}
+.programme-menu:hover .programme-submenu,.programme-menu:focus-within .programme-submenu,.programme-menu.open .programme-submenu,.admissions-menu:hover .admissions-submenu,.admissions-menu:focus-within .admissions-submenu,.admissions-menu.open .admissions-submenu,.about-menu:hover .about-submenu,.about-menu:focus-within .about-submenu,.about-menu.open .about-submenu{display:block}
 .about-submenu{min-width:255px}
-.programme-submenu a,.admissions-submenu a,.about-submenu a{
-display:block;padding:11px 18px;font-size:13px;font-weight:700;
-color:var(--navy);border-bottom:1px solid #edf0f4;text-transform:none;
-}
-.programme-submenu a:last-child,.admissions-submenu a:last-child,
-.about-submenu a:last-child{border-bottom:0}
-.programme-submenu a:hover,.admissions-submenu a:hover,
-.about-submenu a:hover{
-background:#F1F4F8;color:var(--maroon);padding-left:23px;
-}
-.nav-apply{
-background:var(--maroon);color:#fff!important;padding:10px 12px!important;
-border-radius:4px;font-size:12px!important;font-weight:800;
-margin-left:2px;border:1px solid var(--maroon);
-}
+.programme-submenu a,.admissions-submenu a,.about-submenu a{display:block;padding:11px 18px;font-size:13px;font-weight:700;color:var(--navy);border-bottom:1px solid #edf0f4;text-transform:none}
+.programme-submenu a:last-child,.admissions-submenu a:last-child,.about-submenu a:last-child{border-bottom:0}
+.programme-submenu a:hover,.admissions-submenu a:hover,.about-submenu a:hover{background:#F1F4F8;color:var(--maroon);padding-left:23px}
+.nav-apply{background:var(--maroon);color:#fff!important;padding:10px 12px!important;border-radius:4px;font-size:12px!important;font-weight:800;margin-left:2px;border:1px solid var(--maroon)}
 .nav-apply:hover{background:#fff;color:var(--maroon)!important}
-.menu-toggle{
-display:none;border:1px solid var(--maroon);background:var(--maroon);
-color:#fff;padding:8px 13px;font-size:22px;cursor:pointer;border-radius:4px;
-}
-
-/* HERO */
-
-.hero{
-background:linear-gradient(115deg,#0B2452 0%,#12366F 55%,#7A1220 100%);
-padding:48px 0 0;color:#fff;text-align:center;
-}
+.menu-toggle{display:none;border:1px solid var(--maroon);background:var(--maroon);color:#fff;padding:8px 13px;font-size:22px;cursor:pointer;border-radius:4px}
+.hero{background:linear-gradient(115deg,#0B2452 0%,#12366F 55%,#7A1220 100%);padding:48px 0 0;color:#fff;text-align:center}
 .hero .container{padding-bottom:30px}
 .hero h2{font-size:clamp(27px,4vw,45px);font-weight:800;line-height:1.2;margin-bottom:12px}
 .hero .motto{color:var(--gold);font-weight:800;letter-spacing:4px;font-size:14px}
-.hero-intro{
-max-width:790px;margin:17px auto 18px;font-size:clamp(14px,1.5vw,17px);
-line-height:1.8;color:#f1f4fa;font-weight:500;
-}
-.hero-highlights{
-display:flex;justify-content:center;align-items:center;flex-wrap:wrap;
-gap:10px;margin:19px auto 22px;
-}
-.hero-highlight{
-display:inline-block;border:1px solid rgba(255,255,255,.35);
-background:rgba(255,255,255,.09);padding:7px 16px;border-radius:30px;
-font-size:12px;font-weight:800;letter-spacing:.5px;color:#fff;
-}
+.hero-intro{max-width:790px;margin:17px auto 18px;font-size:clamp(14px,1.5vw,17px);line-height:1.8;color:#f1f4fa;font-weight:500}
+.hero-highlights{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;margin:19px auto 22px}
+.hero-highlight{display:inline-block;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.09);padding:7px 16px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:.5px;color:#fff}
 .hero-location{font-size:13px;font-weight:600;color:#fff;margin:13px auto 17px}
 .hero-contact{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:12px}
-.hero-contact a{
-display:inline-block;padding:9px 17px;border-radius:4px;
-font-size:12px;font-weight:800;transition:.25s;
-}
+.hero-contact a{display:inline-block;padding:9px 17px;border-radius:4px;font-size:12px;font-weight:800;transition:.25s}
 .hero-phone{background:var(--gold);color:var(--navy-dark)}
 .hero-email{border:1px solid rgba(255,255,255,.7);color:#fff;background:transparent}
 .hero-contact a:hover{background:#fff;color:var(--maroon);transform:translateY(-2px)}
-.slideshow{
-width:100%;height:clamp(300px,45vw,600px);
-position:relative;overflow:hidden;background:#eee;
-}
-.slide{
-position:absolute;inset:0;width:100%;height:100%;max-width:none;
-object-fit:cover;object-position:center;opacity:0;
-transition:opacity 1s ease;
-filter:brightness(1.06) contrast(1.05) saturate(1.05);
-}
+.slideshow{width:100%;height:clamp(300px,45vw,600px);position:relative;overflow:hidden;background:#eee}
+.slide{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;opacity:0;transition:opacity 1s ease;filter:brightness(1.06) contrast(1.05) saturate(1.05)}
 .slide.active{opacity:1}
-
-/* HOMEPAGE SLIDE CAPTIONS */
-
-.titi-slide-caption{
-position:absolute;
-left:0;
-right:0;
-bottom:0;
-z-index:5;
-padding:65px 7% 35px;
-color:#fff;
-text-align:left;
-background:linear-gradient(transparent,rgba(4,15,35,.88));
-opacity:0;
-visibility:hidden;
-transition:opacity .6s ease,visibility .6s ease;
-pointer-events:none;
-}
-.titi-slide-caption.visible{
-opacity:1;
-visibility:visible;
-}
-.titi-slide-caption-inner{
-max-width:1180px;
-margin:auto;
-}
-.titi-slide-caption h2{
-font-size:clamp(23px,3.5vw,42px);
-line-height:1.2;
-font-weight:800;
-margin-bottom:8px;
-text-shadow:0 2px 8px rgba(0,0,0,.35);
-}
-.titi-slide-caption p{
-font-size:clamp(13px,1.4vw,17px);
-max-width:720px;
-line-height:1.6;
-color:#f1f4fa;
-margin-bottom:13px;
-}
-.titi-slide-caption a{
-display:inline-block;
-pointer-events:auto;
-background:var(--gold);
-color:var(--navy-dark);
-padding:9px 19px;
-border-radius:4px;
-font-size:12px;
-font-weight:800;
-}
-.titi-slide-caption a:hover{
-background:#fff;
-color:var(--maroon);
-}
-@media(max-width:560px){
-.titi-slide-caption{padding:35px 18px 18px}
-.titi-slide-caption h2{font-size:21px;margin-bottom:5px}
-.titi-slide-caption p{font-size:11px;margin-bottom:8px}
-.titi-slide-caption a{font-size:10px;padding:7px 12px}
-}
-
-/* GENERAL SECTIONS */
-
+.titi-slide-caption{position:absolute;left:0;right:0;bottom:0;z-index:5;padding:65px 7% 35px;color:#fff;text-align:left;background:linear-gradient(transparent,rgba(4,15,35,.88));opacity:0;visibility:hidden;transition:opacity .6s ease,visibility .6s ease;pointer-events:none}
+.titi-slide-caption.visible{opacity:1;visibility:visible}
+.titi-slide-caption-inner{max-width:1180px;margin:auto}
+.titi-slide-caption h2{font-size:clamp(23px,3.5vw,42px);line-height:1.2;font-weight:800;margin-bottom:8px;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+.titi-slide-caption p{font-size:clamp(13px,1.4vw,17px);max-width:720px;line-height:1.6;color:#f1f4fa;margin-bottom:13px}
+.titi-slide-caption a{display:inline-block;pointer-events:auto;background:var(--gold);color:var(--navy-dark);padding:9px 19px;border-radius:4px;font-size:12px;font-weight:800}
+.titi-slide-caption a:hover{background:#fff;color:var(--maroon)}
+@media(max-width:560px){.titi-slide-caption{padding:35px 18px 18px}.titi-slide-caption h2{font-size:21px;margin-bottom:5px}.titi-slide-caption p{font-size:11px;margin-bottom:8px}.titi-slide-caption a{font-size:10px;padding:7px 12px}}
 section{padding:76px 0}
 .section-heading{text-align:center;margin-bottom:40px}
-.section-heading h2{
-color:var(--navy);font-size:clamp(26px,3vw,35px);
-font-weight:800;line-height:1.25;margin-bottom:9px;
-}
+.section-heading h2{color:var(--navy);font-size:clamp(26px,3vw,35px);font-weight:800;line-height:1.25;margin-bottom:9px}
 .section-heading p{max-width:680px;margin:auto;color:var(--muted);font-size:15px}
 .gold-line{width:65px;height:4px;background:var(--gold);margin:14px auto;border-radius:5px}
-
-/* QUICK LINKS */
-
 .quick-links{background:#F1F4F8;padding:27px 0;border-bottom:1px solid var(--border)}
 .quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.quick-card{
-background:#fff;padding:19px 12px;text-align:center;
-border:1px solid var(--border);border-bottom:4px solid var(--gold);
-border-radius:5px;color:var(--navy);font-weight:800;font-size:15px;
-box-shadow:0 3px 12px rgba(0,0,0,.035);transition:.25s;
-}
+.quick-card{background:#fff;padding:19px 12px;text-align:center;border:1px solid var(--border);border-bottom:4px solid var(--gold);border-radius:5px;color:var(--navy);font-weight:800;font-size:15px;box-shadow:0 3px 12px rgba(0,0,0,.035);transition:.25s}
 .quick-card:hover{transform:translateY(-4px);color:var(--maroon);box-shadow:var(--shadow)}
-
-/* ABOUT */
-
 .about-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}
 .about-text h3{color:var(--maroon);font-size:27px;margin-bottom:14px;font-weight:800}
 .about-text p{margin-bottom:15px;font-size:15px;color:#46536A}
-.about-photo{
-background:#fff;padding:10px;border:1px solid var(--border);
-border-radius:7px;box-shadow:var(--shadow);
-}
+.about-photo{background:#fff;padding:10px;border:1px solid var(--border);border-radius:7px;box-shadow:var(--shadow)}
 .about-photo img{width:100%;height:340px;object-fit:cover;border-radius:4px}
-.primary-btn{
-display:inline-block;background:var(--maroon);color:#fff;
-padding:12px 25px;border-radius:4px;font-weight:800;margin-top:12px;transition:.25s;
-}
+.primary-btn{display:inline-block;background:var(--maroon);color:#fff;padding:12px 25px;border-radius:4px;font-weight:800;margin-top:12px;transition:.25s}
 .primary-btn:hover{background:var(--navy);transform:translateY(-2px)}
-
-/* ACADEMIC PROGRAMMES */
-
-.programmes{
-background:var(--light);border-top:1px solid var(--border);
-border-bottom:1px solid var(--border);padding:65px 0;
-}
-.programme-columns{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:22px;align-items:stretch;
-}
-.programme-column{
-background:#fff;border:1px solid #DCE3ED;border-radius:9px;
-overflow:hidden;box-shadow:0 6px 20px rgba(10,30,65,.07);
-transition:transform .25s,box-shadow .25s;
-}
-.programme-column:hover{
-transform:translateY(-3px);
-box-shadow:0 12px 28px rgba(10,30,65,.11);
-}
-.programme-column-header{
-background:linear-gradient(125deg,#0F2A5E,#091B3D);
-color:#fff;padding:21px 18px;min-height:112px;
-border-bottom:4px solid var(--gold);
-}
-.programme-column-header-top{
-display:flex;justify-content:space-between;align-items:center;
-gap:8px;margin-bottom:7px;
-}
+.programmes{background:var(--light);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:65px 0}
+.programme-columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;align-items:stretch}
+.programme-column{background:#fff;border:1px solid #DCE3ED;border-radius:9px;overflow:hidden;box-shadow:0 6px 20px rgba(10,30,65,.07);transition:transform .25s,box-shadow .25s}
+.programme-column:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(10,30,65,.11)}
+.programme-column-header{background:linear-gradient(125deg,#0F2A5E,#091B3D);color:#fff;padding:21px 18px;min-height:112px;border-bottom:4px solid var(--gold)}
+.programme-column-header-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:7px}
 .programme-column-header h3{font-size:19px;font-weight:800;line-height:1.25}
 .programme-column-header p{font-size:12px;color:#DCE4F2}
-.programme-count{
-background:var(--gold);color:#091B3D;font-size:11px;
-font-weight:800;padding:5px 10px;border-radius:20px;white-space:nowrap;
-}
-.programme-list{
-padding:15px;display:flex;flex-direction:column;gap:12px;
-}
-.programme-card{
-background:#fff;border:1px solid #E0E6EF;
-border-left:4px solid var(--gold);border-radius:6px;
-padding:16px 14px;transition:.25s;
-}
-.programme-card:hover{
-border-color:#C7D2E2;border-left-color:var(--navy);
-background:#F9FBFE;
-box-shadow:0 6px 16px rgba(10,30,65,.08);
-}
-.programme-card h3{
-font-size:15px;color:var(--navy);font-weight:800;
-line-height:1.4;margin-bottom:7px;
-}
-.programme-card p{
-font-size:12px;color:#657187;line-height:1.65;margin-bottom:10px;
-}
-.programme-duration{
-display:block;font-size:12px;color:#946F08;
-font-weight:800;margin-bottom:11px;
-}
-.programme-action{
-display:inline-block;background:var(--navy);color:#fff;
-padding:8px 13px;border-radius:4px;font-size:11px;
-font-weight:800;transition:.2s;border:1px solid var(--navy);
-}
+.programme-count{background:var(--gold);color:#091B3D;font-size:11px;font-weight:800;padding:5px 10px;border-radius:20px;white-space:nowrap}
+.programme-list{padding:15px;display:flex;flex-direction:column;gap:12px}
+.programme-card{background:#fff;border:1px solid #E0E6EF;border-left:4px solid var(--gold);border-radius:6px;padding:16px 14px;transition:.25s}
+.programme-card:hover{border-color:#C7D2E2;border-left-color:var(--navy);background:#F9FBFE;box-shadow:0 6px 16px rgba(10,30,65,.08)}
+.programme-card h3{font-size:15px;color:var(--navy);font-weight:800;line-height:1.4;margin-bottom:7px}
+.programme-card p{font-size:12px;color:#657187;line-height:1.65;margin-bottom:10px}
+.programme-duration{display:block;font-size:12px;color:#946F08;font-weight:800;margin-bottom:11px}
+.programme-action{display:inline-block;background:var(--navy);color:#fff;padding:8px 13px;border-radius:4px;font-size:11px;font-weight:800;transition:.2s;border:1px solid var(--navy)}
 .programme-action:hover{background:var(--gold);color:var(--navy-dark);border-color:var(--gold)}
-.programme-closed{
-display:inline-block;background:#EEF1F5;color:#68758A;
-padding:7px 11px;border-radius:4px;font-size:10px;font-weight:800;
-}
-.programme-loading{
-text-align:center;color:var(--muted);font-size:13px;padding:20px 8px;
-}
-.programme-error{
-background:#F4F6F9;color:var(--navy);
-border:1px solid #DCE3ED;border-left:4px solid var(--gold);
-padding:15px;border-radius:5px;font-size:12px;line-height:1.5;
-}
-.programme-empty{
-text-align:center;color:var(--muted);padding:18px 8px;font-size:12px;
-}
+.programme-closed{display:inline-block;background:#EEF1F5;color:#68758A;padding:7px 11px;border-radius:4px;font-size:10px;font-weight:800}
+.programme-loading{text-align:center;color:var(--muted);font-size:13px;padding:20px 8px}
+.programme-error{background:#F4F6F9;color:var(--navy);border:1px solid #DCE3ED;border-left:4px solid var(--gold);padding:15px;border-radius:5px;font-size:12px;line-height:1.5}
+.programme-empty{text-align:center;color:var(--muted);padding:18px 8px;font-size:12px}
 .programme-summary{text-align:center;color:var(--muted);font-size:12px;margin-top:25px}
-
-/* ADMISSIONS */
-
-.admissions{
-background:linear-gradient(120deg,var(--navy),var(--navy-dark));
-color:#fff;text-align:center;padding:58px 20px;
-}
+.admissions{background:linear-gradient(120deg,var(--navy),var(--navy-dark));color:#fff;text-align:center;padding:58px 20px}
 .admissions h2{font-size:32px;font-weight:800;margin-bottom:10px}
 .admissions p{max-width:720px;margin:0 auto 20px;color:#e2e8f2;font-size:15px}
 .admissions .primary-btn{background:var(--gold);color:var(--navy)}
 .admissions .primary-btn:hover{background:#fff}
-
-/* APPLICATION */
-
 .application-section{background:#fff;text-align:center}
-.application-wrap{
-max-width:850px;margin:0 auto;background:#fff;padding:12px;
-border:1px solid var(--border);border-radius:7px;box-shadow:var(--shadow);
-}
+.application-wrap{max-width:850px;margin:0 auto;background:#fff;padding:12px;border:1px solid var(--border);border-radius:7px;box-shadow:var(--shadow)}
 .application-wrap img{width:100%;height:auto;max-height:650px;object-fit:contain}
 .application-note{font-size:13px;color:var(--muted);margin-top:12px}
-
-/* CAMPUS GALLERY */
-
 .gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.gallery-card{
-background:#fff;padding:9px;border:1px solid var(--border);
-border-radius:6px;box-shadow:var(--shadow);overflow:hidden;
-}
+.gallery-card{background:#fff;padding:9px;border:1px solid var(--border);border-radius:6px;box-shadow:var(--shadow);overflow:hidden}
 .gallery-card img{width:100%;height:300px;object-fit:cover;border-radius:4px}
-.gallery-card h3{
-text-align:center;padding:12px 5px 5px;
-color:var(--navy);font-size:17px;font-weight:800;
-}
+.gallery-card h3{text-align:center;padding:12px 5px 5px;color:var(--navy);font-size:17px;font-weight:800}
 .gallery-card p{text-align:center;padding:0 10px 12px;color:var(--muted);font-size:13px}
 .gallery-more{text-align:center;margin-top:28px}
-
-/* INSTITUTE POSTER */
-
 .poster-section{background:var(--light)}
-.poster-wrap{
-max-width:750px;margin:auto;padding:10px;background:#fff;
-border:1px solid var(--border);border-radius:6px;box-shadow:var(--shadow);
-}
+.poster-wrap{max-width:750px;margin:auto;padding:10px;background:#fff;border:1px solid var(--border);border-radius:6px;box-shadow:var(--shadow)}
 .poster-wrap img{width:100%;height:auto;object-fit:contain}
-
-/* SHORT COURSES */
-
 #shortCourseInformation{background:#fff}
-.short-course-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-gap:18px;
-}
-.short-course{
-position:relative;background:#fff;
-border:1px solid #E0E6EF;border-top:4px solid var(--gold);
-padding:20px 18px;border-radius:7px;
-color:var(--navy);font-size:15px;font-weight:800;
-box-shadow:0 5px 17px rgba(10,30,65,.055);
-transition:transform .25s,box-shadow .25s;
-}
-.short-course:hover{
-transform:translateY(-4px);
-box-shadow:0 11px 25px rgba(10,30,65,.11);
-border-color:#D3DCE9;
-border-top-color:var(--gold);
-}
-.course-description{
-display:block;font-size:12px;font-weight:400;
-color:var(--muted);margin-top:8px;line-height:1.7;
-}
-.course-duration{
-display:block;font-size:11px;color:#946F08;
-font-weight:800;margin-top:11px;
-}
-
-/* CONTACT */
-
+.short-course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.short-course{position:relative;background:#fff;border:1px solid #E0E6EF;border-top:4px solid var(--gold);padding:20px 18px;border-radius:7px;color:var(--navy);font-size:15px;font-weight:800;box-shadow:0 5px 17px rgba(10,30,65,.055);transition:transform .25s,box-shadow .25s}
+.short-course:hover{transform:translateY(-4px);box-shadow:0 11px 25px rgba(10,30,65,.11);border-color:#D3DCE9;border-top-color:var(--gold)}
+.course-description{display:block;font-size:12px;font-weight:400;color:var(--muted);margin-top:8px;line-height:1.7}
+.course-duration{display:block;font-size:11px;color:#946F08;font-weight:800;margin-top:11px}
 .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.contact-card{
-background:#fff;border:1px solid var(--border);
-border-top:4px solid var(--gold);padding:22px;border-radius:5px;
-}
+.contact-card{background:#fff;border:1px solid var(--border);border-top:4px solid var(--gold);padding:22px;border-radius:5px}
 .contact-card h3{color:var(--navy);font-size:17px;font-weight:800;margin-bottom:8px}
 .contact-card p{color:var(--muted);font-size:13px}
 .contact-card a{color:var(--maroon);font-weight:800;overflow-wrap:anywhere}
 .contact-card a:hover{color:var(--navy);text-decoration:underline}
-
-/* FOOTER */
-
 .site-footer{background:var(--navy-dark);color:#fff;padding:55px 0 0}
-.footer-grid{
-display:grid;grid-template-columns:1.2fr 1fr 1fr;
-gap:35px;padding-bottom:35px;
-}
+.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:35px;padding-bottom:35px}
 .footer-brand h3{font-size:21px;line-height:1.3;font-weight:800;margin-bottom:8px}
 .footer-motto{color:var(--gold);font-weight:800;letter-spacing:2px;font-size:12px;margin-bottom:14px}
 .footer-brand p,.footer-column p{font-size:13px;color:#d4dbea;margin-bottom:12px}
@@ -485,17 +215,11 @@ gap:35px;padding-bottom:35px;
 .footer-column a{font-size:13px;color:#e4e9f2}
 .footer-column a:hover{color:var(--gold)}
 .footer-contact-link{overflow-wrap:anywhere}
-.footer-apply{
-display:inline-block;background:var(--maroon);padding:10px 17px;
-border-radius:4px;font-weight:800;margin-top:7px;
-}
+.footer-apply{display:inline-block;background:var(--maroon);padding:10px 17px;border-radius:4px;font-weight:800;margin-top:7px}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding:17px 0;text-align:center}
 .footer-bottom p{font-size:12px;color:#cbd3e1}
 .footer-bottom strong{color:var(--gold)}
 .site-footer,.site-footer *{font-weight:700!important}
-
-/* TABLET */
-
 @media(min-width:851px) and (max-width:1100px){
 .container.header-inner{width:96%;gap:8px;min-height:88px}
 .brand img{width:112px;height:68px}
@@ -507,86 +231,26 @@ nav a,nav button.nav-link{font-size:10px;letter-spacing:0}
 .programme-column-header{padding:17px 13px}
 .programme-column-header h3{font-size:17px}
 }
-
-/* MOBILE */
-
 @media(max-width:850px){
-.container.header-inner{
-width:94%;min-height:88px;gap:12px;justify-content:space-between;
-}
+.container.header-inner{width:94%;min-height:88px;gap:12px;justify-content:space-between}
 .brand img{width:145px;height:72px}
 .menu-toggle{display:block;flex-shrink:0}
-nav{
-display:none;position:absolute;top:100%;left:0;right:0;width:100%;
-background:#FFFFFF;padding:15px 5%;flex-direction:column;
-align-items:stretch;gap:0;box-shadow:0 8px 18px rgba(0,0,0,.15);
-max-height:calc(100vh - 88px);overflow-y:auto;border-top:1px solid var(--border);
-}
+nav{display:none;position:absolute;top:100%;left:0;right:0;width:100%;background:#FFFFFF;padding:15px 5%;flex-direction:column;align-items:stretch;gap:0;box-shadow:0 8px 18px rgba(0,0,0,.15);max-height:calc(100vh - 88px);overflow-y:auto;border-top:1px solid var(--border)}
 nav.open{display:flex}
-nav>a,nav button.nav-link{
-color:#111;font-size:14px;font-weight:800;padding:12px 8px;
-border-bottom:1px solid #edf0f4;width:100%;text-align:left;
-}
+nav>a,nav button.nav-link{color:#111;font-size:14px;font-weight:800;padding:12px 8px;border-bottom:1px solid #edf0f4;width:100%;text-align:left}
 nav a:hover,nav button.nav-link:hover{color:var(--maroon)}
-.programme-menu,.admissions-menu,.about-menu,.news-menu{
-display:block;
-width:100%;
-}
+.programme-menu,.admissions-menu,.about-menu,.news-menu{display:block;width:100%}
 nav button.nav-link{justify-content:space-between}
 .news-menu{position:relative}
-.news-menu .news-main-link{
-display:inline-flex;
-width:calc(100% - 45px);
-padding:12px 8px;
-font-size:14px;
-font-weight:800;
-}
-.news-menu .news-toggle{
-position:absolute;
-right:0;
-top:0;
-width:45px!important;
-height:46px;
-display:flex;
-align-items:center;
-justify-content:center;
-border-bottom:1px solid #edf0f4;
-}
-.news-submenu{
-position:static;
-min-width:0;
-width:100%;
-box-shadow:none;
-border-top:2px solid var(--gold);
-border-radius:0;
-padding:4px 0;
-background:#F5F6F8;
-}
-.news-submenu a{
-color:#222;
-padding:11px 20px;
-font-size:13px;
-border-bottom:1px solid #e2e5e9;
-}
-.news-submenu a:hover{
-background:#fff;
-color:var(--maroon);
-padding-left:25px;
-}
-.programme-submenu,.admissions-submenu,.about-submenu{
-position:static;min-width:0;width:100%;box-shadow:none;
-border-top:2px solid var(--gold);border-radius:0;padding:4px 0;background:#F5F6F8;
-}
-.programme-submenu a,.admissions-submenu a,.about-submenu a{
-color:#222;padding:11px 20px;font-size:13px;border-bottom:1px solid #e2e5e9;
-}
-.programme-submenu a:hover,.admissions-submenu a:hover,.about-submenu a:hover{
-background:#fff;color:var(--maroon);padding-left:25px;
-}
-.nav-apply{
-padding:11px 14px!important;margin-top:10px;text-align:center;
-border-bottom:0;background:var(--maroon);color:#fff!important;
-}
+.news-menu .news-main-link{display:inline-flex;width:calc(100% - 45px);padding:12px 8px;font-size:14px;font-weight:800}
+.news-menu .news-toggle{position:absolute;right:0;top:0;width:45px!important;height:46px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid #edf0f4}
+.news-submenu{position:static;min-width:0;width:100%;box-shadow:none;border-top:2px solid var(--gold);border-radius:0;padding:4px 0;background:#F5F6F8}
+.news-submenu a{color:#222;padding:11px 20px;font-size:13px;border-bottom:1px solid #e2e5e9}
+.news-submenu a:hover{background:#fff;color:var(--maroon);padding-left:25px}
+.programme-submenu,.admissions-submenu,.about-submenu{position:static;min-width:0;width:100%;box-shadow:none;border-top:2px solid var(--gold);border-radius:0;padding:4px 0;background:#F5F6F8}
+.programme-submenu a,.admissions-submenu a,.about-submenu a{color:#222;padding:11px 20px;font-size:13px;border-bottom:1px solid #e2e5e9}
+.programme-submenu a:hover,.admissions-submenu a:hover,.about-submenu a:hover{background:#fff;color:var(--maroon);padding-left:25px}
+.nav-apply{padding:11px 14px!important;margin-top:10px;text-align:center;border-bottom:0;background:var(--maroon);color:#fff!important}
 .about-grid{grid-template-columns:1fr}
 .programme-columns{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
 .programme-column-header{padding:16px 12px}
@@ -600,9 +264,6 @@ border-bottom:0;background:var(--maroon);color:#fff!important;
 .footer-grid{grid-template-columns:1fr 1fr;gap:30px}
 .short-course-grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
 }
-
-/* SMALL MOBILE */
-
 @media(max-width:560px){
 .topbar{font-size:11px;letter-spacing:.5px}
 .header-inner{min-height:78px}
@@ -652,7 +313,6 @@ section{padding:49px 0}
 .site-footer{padding-top:42px}
 .footer-grid{grid-template-columns:1fr;gap:29px}
 }
-
 @media(max-width:360px){
 .programme-column-header h3{font-size:15px}
 .programme-card{padding:12px 10px}
@@ -670,15 +330,13 @@ TAHIDI INTERNATIONAL TRAINING INSTITUTE | BREAKING THE LIMITS
 
 <header>
 <div class="container header-inner">
-
 <a href="#home" class="brand">
-<img src="BYE.png" alt="Tahidi International Training Institute Logo">
+<img src="https://www.titi.ac.ug/BYE.png" alt="Official Tahidi International Training Institute logo">
 </a>
 
 <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
 
 <nav id="mainNav">
-
 <a href="#home">HOME</a>
 
 <div class="about-menu" id="aboutMenu">
@@ -725,8 +383,7 @@ ADMISSIONS <span class="dropdown-arrow">▼</span>
 
 <div class="news-menu" id="newsMenu">
 <a href="news.html" class="news-main-link">NEWS</a>
-<button type="button" class="nav-link news-toggle" id="newsToggle"
-aria-label="Open News submenu" aria-expanded="false" aria-controls="newsSubmenu">
+<button type="button" class="nav-link news-toggle" id="newsToggle" aria-label="Open News submenu" aria-expanded="false" aria-controls="newsSubmenu">
 <span class="dropdown-arrow">▼</span>
 </button>
 <div class="news-submenu" id="newsSubmenu">
@@ -738,7 +395,6 @@ aria-label="Open News submenu" aria-expanded="false" aria-controls="newsSubmenu"
 <a href="gallery.html">GALLERY</a>
 <a href="contacts.html">CONTACT</a>
 <a href="apply.html#online-application" class="nav-apply">APPLY NOW</a>
-
 </nav>
 </div>
 </header>
@@ -817,7 +473,6 @@ Empowering learners through quality education, practical professional training a
 </div>
 
 <div class="programme-columns">
-
 <div class="programme-column" id="diploma">
 <div class="programme-column-header">
 <div class="programme-column-header-top">
@@ -856,7 +511,6 @@ Empowering learners through quality education, practical professional training a
 <div class="programme-loading">Loading Short Courses...</div>
 </div>
 </div>
-
 </div>
 <p class="programme-summary" id="programmeSummary">Connecting to the TITI admissions database...</p>
 </div>
@@ -999,168 +653,79 @@ Empowering learners through quality education, practical professional training a
 </footer>
 
 <script>
-/* =========================================================
-   TITI SUPABASE CONFIGURATION
-   ========================================================= */
-
+/* TITI SUPABASE CONFIGURATION */
 const TITI_SUPABASE_URL = 'https://jlmbiauilmajuvrnuaul.supabase.co';
 const TITI_SUPABASE_KEY = 'sb_publishable_b3g7gWtSGVtI5lCyCR5LxA_KjFXh08W';
-
 const TITI_PROGRAMMES_TABLE = 'programmes';
 const TITI_GALLERY_TABLE = 'titi_gallery_images';
 const TITI_HOMEPAGE_SLIDES_TABLE = 'titi_homepage_slides';
 
-/* =========================================================
-   HTML SECURITY AND URL VALIDATION
-   ========================================================= */
-
+/* HTML SECURITY AND URL VALIDATION */
 function titiEscape(value){
     return String(value ?? '').replace(/[&<>"']/g,function(character){
-        const entities={
-            '&':'&amp;',
-            '<':'&lt;',
-            '>':'&gt;',
-            '"':'&quot;',
-            "'":'&#039;'
-        };
+        const entities={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'};
         return entities[character];
     });
 }
 
 function titiSafeImageURL(value){
     if(!value || typeof value!=='string')return '';
-
     try{
         const url=new URL(value,window.location.href);
-
-        if(url.protocol!=='https:' && url.protocol!=='http:'){
-            return '';
-        }
-
+        if(url.protocol!=='https:' && url.protocol!=='http:')return '';
         return url.href;
-    }catch(error){
-        return '';
-    }
+    }catch(error){return '';}
 }
 
 function titiSafeLinkURL(value){
     if(!value || typeof value!=='string')return '';
-
     try{
         const url=new URL(value,window.location.href);
-
-        if(['https:','http:','mailto:','tel:'].includes(url.protocol)){
-            return url.href;
-        }
-
+        if(['https:','http:','mailto:','tel:'].includes(url.protocol))return url.href;
         return '';
-    }catch(error){
-        return '';
-    }
+    }catch(error){return '';}
 }
 
-/* =========================================================
-   PROGRAMME CARDS
-   ========================================================= */
-
+/* PROGRAMME CARDS */
 function titiProgrammeCard(programme){
-
     const name=titiEscape(programme.programme_name);
-
-    const description=titiEscape(
-        programme.description || 'Professional training designed to develop knowledge and practical skills.'
-    );
-
-    const duration=programme.duration
-        ? `<div class="programme-duration">Duration: ${titiEscape(programme.duration)}</div>`
-        : '';
-
+    const description=titiEscape(programme.description || 'Professional training designed to develop knowledge and practical skills.');
+    const duration=programme.duration ? `<div class="programme-duration">Duration: ${titiEscape(programme.duration)}</div>` : '';
     const applicationButton=programme.application_open===true
         ? `<a class="programme-action" href="apply.html#online-application">Apply for this Programme</a>`
         : `<span class="programme-closed">Admissions Currently Closed</span>`;
-
-    return `
-        <article class="programme-card">
-            <h3>${name}</h3>
-            <p>${description}</p>
-            ${duration}
-            ${applicationButton}
-        </article>`;
+    return `<article class="programme-card"><h3>${name}</h3><p>${description}</p>${duration}${applicationButton}</article>`;
 }
 
 function titiShortCourseCard(programme){
-
     const name=titiEscape(programme.programme_name);
-
-    const description=titiEscape(
-        programme.description || 'Practical professional skills training.'
-    );
-
-    const duration=programme.duration
-        ? `<div class="programme-duration">Duration: ${titiEscape(programme.duration)}</div>`
-        : '';
-
-    return `
-        <article class="programme-card">
-            <h3>${name}</h3>
-            <p>${description}</p>
-            ${duration}
-            <a class="programme-action" href="apply.html#online-application">Enquire / Apply</a>
-        </article>`;
+    const description=titiEscape(programme.description || 'Practical professional skills training.');
+    const duration=programme.duration ? `<div class="programme-duration">Duration: ${titiEscape(programme.duration)}</div>` : '';
+    return `<article class="programme-card"><h3>${name}</h3><p>${description}</p>${duration}<a class="programme-action" href="apply.html#online-application">Enquire / Apply</a></article>`;
 }
 
 function titiShortCourseInformationCard(programme){
-
     const name=titiEscape(programme.programme_name);
-
-    const description=titiEscape(
-        programme.description || 'Practical professional skills training.'
-    );
-
-    const duration=programme.duration
-        ? `<span class="course-duration">Duration: ${titiEscape(programme.duration)}</span>`
-        : '';
-
-    return `
-        <div class="short-course">
-            ${name}
-            <span class="course-description">${description}</span>
-            ${duration}
-        </div>`;
+    const description=titiEscape(programme.description || 'Practical professional skills training.');
+    const duration=programme.duration ? `<span class="course-duration">Duration: ${titiEscape(programme.duration)}</span>` : '';
+    return `<div class="short-course">${name}<span class="course-description">${description}</span>${duration}</div>`;
 }
 
-/* =========================================================
-   DATABASE ERROR DISPLAY
-   ========================================================= */
-
+/* DATABASE ERROR DISPLAY */
 function titiShowError(message){
-
-    const errorHTML=`
-        <div class="programme-error">
-            <strong>Programme information is temporarily unavailable.</strong>
-            <br>${titiEscape(message)}
-            <br>Please contact TITI administration for assistance.
-        </div>`;
-
+    const errorHTML=`<div class="programme-error"><strong>Programme information is temporarily unavailable.</strong><br>${titiEscape(message)}<br>Please contact TITI administration for assistance.</div>`;
     document.getElementById('diplomaGrid').innerHTML=errorHTML;
     document.getElementById('certificateGrid').innerHTML=errorHTML;
     document.getElementById('shortCourseGrid').innerHTML=errorHTML;
     document.getElementById('shortCourseInformationGrid').innerHTML=errorHTML;
-
     document.getElementById('diplomaCount').textContent='Unavailable';
     document.getElementById('certificateCount').textContent='Unavailable';
     document.getElementById('shortCourseCount').textContent='Unavailable';
-
-    document.getElementById('programmeSummary').textContent=
-        'Unable to retrieve programme information at this time.';
+    document.getElementById('programmeSummary').textContent='Unable to retrieve programme information at this time.';
 }
 
-/* =========================================================
-   LOAD PROGRAMMES FROM SUPABASE
-   ========================================================= */
-
+/* LOAD PROGRAMMES FROM SUPABASE */
 async function loadTITIProgrammes(){
-
     const diplomaGrid=document.getElementById('diplomaGrid');
     const certificateGrid=document.getElementById('certificateGrid');
     const shortCourseGrid=document.getElementById('shortCourseGrid');
@@ -1168,35 +733,21 @@ async function loadTITIProgrammes(){
     const summary=document.getElementById('programmeSummary');
 
     try{
-
-        const endpoint =
-            `${TITI_SUPABASE_URL}/rest/v1/${TITI_PROGRAMMES_TABLE}?select=id,programme_name,programme_level,description,duration,application_open&order=programme_level.asc,programme_name.asc`;
-
-        const response=await fetch(endpoint,{
-            method:'GET',
-            headers:{
-                'apikey':TITI_SUPABASE_KEY,
-                'Accept':'application/json'
-            },
-            cache:'no-store'
-        });
+        const endpoint=`${TITI_SUPABASE_URL}/rest/v1/${TITI_PROGRAMMES_TABLE}?select=id,programme_name,programme_level,description,duration,application_open&order=programme_level.asc,programme_name.asc`;
+        const response=await fetch(endpoint,{method:'GET',headers:{'apikey':TITI_SUPABASE_KEY,'Accept':'application/json'},cache:'no-store'});
 
         if(!response.ok){
-
             let errorMessage='Database request failed.';
             let errorCode='';
             let errorDetails='';
             let errorHint='';
-
             try{
                 const errorData=await response.json();
                 errorMessage=errorData.message || errorData.error || errorMessage;
                 errorCode=errorData.code || '';
                 errorDetails=errorData.details || '';
                 errorHint=errorData.hint || '';
-            }catch(error){
-                console.error('Could not read Supabase error response:',error);
-            }
+            }catch(error){console.error('Could not read Supabase error response:',error);}
 
             console.error('Supabase HTTP status:',response.status);
             console.error('Supabase error code:',errorCode);
@@ -1204,116 +755,56 @@ async function loadTITIProgrammes(){
             console.error('Supabase error details:',errorDetails);
             console.error('Supabase error hint:',errorHint);
 
-            if(response.status===401){
-                throw new Error(
-                    `HTTP 401: ${errorMessage}. Verify that the active Publishable key belongs to project jlmbiauilmajuvrnuaul.`
-                );
-            }
-
-            if(response.status===403){
-                throw new Error(
-                    `HTTP 403: ${errorMessage}. Check the programmes table SELECT permission and Row Level Security policies. ${errorDetails} ${errorHint}`
-                );
-            }
-
-            throw new Error(
-                `HTTP ${response.status}${errorCode ? ' | '+errorCode : ''}: ${errorMessage} ${errorDetails} ${errorHint}`
-            );
+            if(response.status===401)throw new Error(`HTTP 401: ${errorMessage}. Verify that the active Publishable key belongs to project jlmbiauilmajuvrnuaul.`);
+            if(response.status===403)throw new Error(`HTTP 403: ${errorMessage}. Check the programmes table SELECT permission and Row Level Security policies. ${errorDetails} ${errorHint}`);
+            throw new Error(`HTTP ${response.status}${errorCode ? ' | '+errorCode : ''}: ${errorMessage} ${errorDetails} ${errorHint}`);
         }
 
         const programmes=await response.json();
+        if(!Array.isArray(programmes))throw new Error('Unexpected programme data received.');
 
-        if(!Array.isArray(programmes)){
-            throw new Error('Unexpected programme data received.');
-        }
+        const diplomas=programmes.filter(item=>String(item.programme_level||'').trim().toLowerCase()==='diploma');
+        const certificates=programmes.filter(item=>String(item.programme_level||'').trim().toLowerCase()==='certificate');
+        const shortCourses=programmes.filter(item=>['short course','short courses','short-course','short courses programme'].includes(String(item.programme_level||'').trim().toLowerCase()));
 
-        const diplomas=programmes.filter(item=>
-            String(item.programme_level||'').trim().toLowerCase()==='diploma'
-        );
-
-        const certificates=programmes.filter(item=>
-            String(item.programme_level||'').trim().toLowerCase()==='certificate'
-        );
-
-        const shortCourses=programmes.filter(item=>
-            ['short course','short courses','short-course','short courses programme'].includes(
-                String(item.programme_level||'').trim().toLowerCase()
-            )
-        );
-
-        diplomaGrid.innerHTML=diplomas.length
-            ? diplomas.map(titiProgrammeCard).join('')
-            : '<div class="programme-empty">No Diploma programmes are currently available.</div>';
-
-        certificateGrid.innerHTML=certificates.length
-            ? certificates.map(titiProgrammeCard).join('')
-            : '<div class="programme-empty">No Certificate programmes are currently available.</div>';
-
-        shortCourseGrid.innerHTML=shortCourses.length
-            ? shortCourses.map(titiShortCourseCard).join('')
-            : '<div class="programme-empty">No Short Courses are currently available.</div>';
-
-        shortCourseInformationGrid.innerHTML=shortCourses.length
-            ? shortCourses.map(titiShortCourseInformationCard).join('')
-            : '<div class="programme-empty">No Short Courses are currently available.</div>';
+        diplomaGrid.innerHTML=diplomas.length ? diplomas.map(titiProgrammeCard).join('') : '<div class="programme-empty">No Diploma programmes are currently available.</div>';
+        certificateGrid.innerHTML=certificates.length ? certificates.map(titiProgrammeCard).join('') : '<div class="programme-empty">No Certificate programmes are currently available.</div>';
+        shortCourseGrid.innerHTML=shortCourses.length ? shortCourses.map(titiShortCourseCard).join('') : '<div class="programme-empty">No Short Courses are currently available.</div>';
+        shortCourseInformationGrid.innerHTML=shortCourses.length ? shortCourses.map(titiShortCourseInformationCard).join('') : '<div class="programme-empty">No Short Courses are currently available.</div>';
 
         document.getElementById('diplomaCount').textContent=`${diplomas.length} Programmes`;
         document.getElementById('certificateCount').textContent=`${certificates.length} Programmes`;
         document.getElementById('shortCourseCount').textContent=`${shortCourses.length} Courses`;
+        summary.textContent=`Database connected successfully. ${programmes.length} programmes retrieved: ${diplomas.length} Diplomas, ${certificates.length} Certificates and ${shortCourses.length} Short Courses.`;
 
-        summary.textContent=
-            `Database connected successfully. ${programmes.length} programmes retrieved: ${diplomas.length} Diplomas, ${certificates.length} Certificates and ${shortCourses.length} Short Courses.`;
-
-        console.log('TITI programmes successfully loaded.',{
-            total:programmes.length,
-            diplomas:diplomas.length,
-            certificates:certificates.length,
-            shortCourses:shortCourses.length
-        });
-
+        console.log('TITI programmes successfully loaded.',{total:programmes.length,diplomas:diplomas.length,certificates:certificates.length,shortCourses:shortCourses.length});
     }catch(error){
-
         console.error('TITI programme database error:',error);
         titiShowError(error.message||'Please check your database connection.');
     }
 }
 
-/* =========================================================
-   HOMEPAGE SLIDESHOW
-   The original two campus photographs are retained as fallback.
-   ========================================================= */
-
+/* HOMEPAGE SLIDESHOW */
 let currentSlide=0;
 let homepageSlideTimer=null;
 let titiHomepageSlides=[];
 let titiSlidesRequestRunning=false;
-
 const titiSlideshow=document.getElementById('homepageSlideshow');
 
 const titiFallbackSlides=[
-    {
-        src:'tahidi%20bulding%201.png',
-        alt:'Tahidi Institute campus building'
-    },
-    {
-        src:'tahidi%20bulding%202.png',
-        alt:'Tahidi Institute campus'
-    }
+    {src:'tahidi%20bulding%201.png',alt:'Tahidi Institute campus building'},
+    {src:'tahidi%20bulding%202.png',alt:'Tahidi Institute campus'}
 ];
 
 function titiGetSlideImages(){
-    return Array.from(
-        titiSlideshow.querySelectorAll(':scope > img.slide')
-    );
+    return Array.from(titiSlideshow.querySelectorAll(':scope > img.slide'));
 }
 
 function titiShowSlideCaption(slideData){
-
     const caption=document.getElementById('titiSlideCaption');
     const title=document.getElementById('titiSlideTitle');
     const description=document.getElementById('titiSlideDescription');
     const button=document.getElementById('titiSlideButton');
-
     if(!caption || !title || !description || !button)return;
 
     if(!slideData || (!slideData.title && !slideData.description && !slideData.button_text)){
@@ -1327,7 +818,6 @@ function titiShowSlideCaption(slideData){
 
     title.textContent=slideData.title || '';
     description.textContent=slideData.description || '';
-
     const buttonText=String(slideData.button_text || '').trim();
     const buttonLink=titiSafeLinkURL(slideData.button_link);
 
@@ -1335,92 +825,50 @@ function titiShowSlideCaption(slideData){
         button.textContent=buttonText;
         button.href=buttonLink;
         button.hidden=false;
-
-        if(/^https?:/i.test(buttonLink)){
-            button.target='_blank';
-            button.rel='noopener noreferrer';
-        }else{
-            button.target='_self';
-            button.rel='noopener';
-        }
+        if(/^https?:/i.test(buttonLink)){button.target='_blank';button.rel='noopener noreferrer';}
+        else{button.target='_self';button.rel='noopener';}
     }else{
         button.hidden=true;
         button.removeAttribute('href');
     }
-
     caption.classList.add('visible');
 }
 
 function titiSetActiveSlide(index){
-
     const images=titiGetSlideImages();
-
     if(!images.length)return;
-
     currentSlide=(index+images.length)%images.length;
-
-    images.forEach((image,imageIndex)=>{
-        image.classList.toggle('active',imageIndex===currentSlide);
-    });
-
-    if(titiHomepageSlides.length){
-        titiShowSlideCaption(titiHomepageSlides[currentSlide]);
-    }else{
-        titiShowSlideCaption(null);
-    }
+    images.forEach((image,imageIndex)=>image.classList.toggle('active',imageIndex===currentSlide));
+    if(titiHomepageSlides.length)titiShowSlideCaption(titiHomepageSlides[currentSlide]);
+    else titiShowSlideCaption(null);
 }
 
 function titiStartHomepageSlideshow(){
-
-    if(homepageSlideTimer){
-        clearInterval(homepageSlideTimer);
-        homepageSlideTimer=null;
-    }
-
+    if(homepageSlideTimer){clearInterval(homepageSlideTimer);homepageSlideTimer=null;}
     const images=titiGetSlideImages();
-
     if(!images.length)return;
-
     currentSlide=0;
     titiSetActiveSlide(0);
-
     if(images.length<=1)return;
-
     homepageSlideTimer=setInterval(()=>{
         const currentImages=titiGetSlideImages();
-
         if(currentImages.length<=1)return;
-
         titiSetActiveSlide((currentSlide+1)%currentImages.length);
-
     },5000);
 }
 
 function titiRestoreFallbackSlides(){
-
     titiHomepageSlides=[];
-
     const caption=document.getElementById('titiSlideCaption');
-
-    titiSlideshow.querySelectorAll(':scope > img.slide').forEach(image=>{
-        image.remove();
-    });
+    titiSlideshow.querySelectorAll(':scope > img.slide').forEach(image=>image.remove());
 
     titiFallbackSlides.forEach((fallback,index)=>{
-
         const image=document.createElement('img');
         image.className='slide';
         image.src=fallback.src;
         image.alt=fallback.alt;
-
-        if(index===0){
-            image.classList.add('active');
-        }
-
-        image.addEventListener('error',()=>{
-            console.warn('TITI fallback slideshow image could not be loaded:',fallback.src);
-        });
-
+        if(index===0)image.classList.add('active');
+        image.addEventListener('error',()=>console.warn('TITI fallback slideshow image could not be loaded:',fallback.src));
         titiSlideshow.insertBefore(image,caption);
     });
 
@@ -1430,280 +878,144 @@ function titiRestoreFallbackSlides(){
 }
 
 function titiDisplayAdminSlides(slides){
-
     const caption=document.getElementById('titiSlideCaption');
+    if(!Array.isArray(slides) || !slides.length){titiRestoreFallbackSlides();return;}
 
-    if(!Array.isArray(slides) || !slides.length){
-        titiRestoreFallbackSlides();
-        return;
-    }
-
-    const validSlides=slides.filter(slide=>
-        titiSafeImageURL(slide.image_url)
-    );
-
+    const validSlides=slides.filter(slide=>titiSafeImageURL(slide.image_url));
     if(!validSlides.length){
         console.warn('TITI homepage slides contain no valid image URLs. Using fallback images.');
         titiRestoreFallbackSlides();
         return;
     }
 
-    if(homepageSlideTimer){
-        clearInterval(homepageSlideTimer);
-        homepageSlideTimer=null;
-    }
-
+    if(homepageSlideTimer){clearInterval(homepageSlideTimer);homepageSlideTimer=null;}
     titiHomepageSlides=validSlides;
-
-    titiSlideshow.querySelectorAll(':scope > img.slide').forEach(image=>{
-        image.remove();
-    });
+    titiSlideshow.querySelectorAll(':scope > img.slide').forEach(image=>image.remove());
 
     validSlides.forEach((slide,index)=>{
-
         const image=document.createElement('img');
-
         image.className='slide';
         image.src=titiSafeImageURL(slide.image_url);
         image.alt=slide.title || 'Tahidi International Training Institute homepage slide';
         image.loading=index===0?'eager':'lazy';
-
-        if(index===0){
-            image.classList.add('active');
-        }
+        if(index===0)image.classList.add('active');
 
         image.addEventListener('error',()=>{
             console.error('TITI homepage slide image failed to load:',slide.image_url);
-
             image.remove();
-
             titiHomepageSlides=titiHomepageSlides.filter(item=>item!==slide);
-
-            if(!titiGetSlideImages().length){
-                titiRestoreFallbackSlides();
-            }else{
-                currentSlide=0;
-                titiStartHomepageSlideshow();
-            }
+            if(!titiGetSlideImages().length)titiRestoreFallbackSlides();
+            else{currentSlide=0;titiStartHomepageSlideshow();}
         });
-
         titiSlideshow.insertBefore(image,caption);
     });
 
     currentSlide=0;
     titiStartHomepageSlideshow();
-
     console.log('TITI homepage slides loaded:',validSlides.length);
 }
 
-/* =========================================================
-   LOAD ACTIVE HOMEPAGE SLIDES FROM SUPABASE
-   Table: titi_homepage_slides
-   ========================================================= */
-
+/* LOAD ACTIVE HOMEPAGE SLIDES FROM SUPABASE */
 async function loadTITIHomepageSlides(){
-
     if(titiSlidesRequestRunning)return;
-
     titiSlidesRequestRunning=true;
 
     try{
-
-        const endpoint=
-            `${TITI_SUPABASE_URL}/rest/v1/${TITI_HOMEPAGE_SLIDES_TABLE}`+
-            `?select=id,title,description,image_url,button_text,button_link,display_order,is_active`+
-            `&is_active=eq.true`+
-            `&order=display_order.asc`;
-
-        const response=await fetch(endpoint,{
-            method:'GET',
-            headers:{
-                'apikey':TITI_SUPABASE_KEY,
-                'Accept':'application/json'
-            },
-            cache:'no-store'
-        });
+        const endpoint=`${TITI_SUPABASE_URL}/rest/v1/${TITI_HOMEPAGE_SLIDES_TABLE}?select=id,title,description,image_url,button_text,button_link,display_order,is_active&is_active=eq.true&order=display_order.asc`;
+        const response=await fetch(endpoint,{method:'GET',headers:{'apikey':TITI_SUPABASE_KEY,'Accept':'application/json'},cache:'no-store'});
 
         if(!response.ok){
-
             let message='Homepage slides could not be retrieved.';
             let code='';
-
             try{
                 const errorData=await response.json();
                 message=errorData.message || errorData.error || message;
                 code=errorData.code || '';
             }catch(error){}
-
-            throw new Error(
-                `HTTP ${response.status}${code ? ' | '+code : ''}: ${message}`
-            );
+            throw new Error(`HTTP ${response.status}${code ? ' | '+code : ''}: ${message}`);
         }
 
         const slides=await response.json();
-
-        if(!Array.isArray(slides)){
-            throw new Error('Unexpected homepage slide information received.');
-        }
-
+        if(!Array.isArray(slides))throw new Error('Unexpected homepage slide information received.');
         if(!slides.length){
             console.info('No active TITI homepage slides found. Displaying the original campus images.');
             titiRestoreFallbackSlides();
             return;
         }
-
         titiDisplayAdminSlides(slides);
-
     }catch(error){
-
         console.error('TITI homepage slides connection error:',error);
-
-        /* Keep the original campus images working if Supabase is unavailable. */
-        if(!titiHomepageSlides.length){
-            titiRestoreFallbackSlides();
-        }
-
+        if(!titiHomepageSlides.length)titiRestoreFallbackSlides();
     }finally{
-
         titiSlidesRequestRunning=false;
-
     }
 }
 
-/* =========================================================
-   DISPLAY PUBLISHED PHOTOGRAPHS IN CAMPUS GALLERY ONLY
-   Gallery photographs are NOT added to the homepage slideshow.
-   ========================================================= */
-
+/* DISPLAY PUBLISHED PHOTOGRAPHS IN CAMPUS GALLERY ONLY */
 function titiDisplayHomepageGallery(images){
-
     const gallery=document.getElementById('homepageGalleryGrid');
-
-    if(!gallery)return;
-
-    if(!images.length){
-        return;
-    }
-
-    const validImages=images.filter(photo=>
-        titiSafeImageURL(photo.image_url)
-    );
-
+    if(!gallery || !images.length)return;
+    const validImages=images.filter(photo=>titiSafeImageURL(photo.image_url));
     if(!validImages.length)return;
 
     gallery.innerHTML=validImages.map((photo,index)=>`
-
         <a class="gallery-card" href="gallery.html" aria-label="View the full gallery">
-
-            <img
-                src="${titiEscape(titiSafeImageURL(photo.image_url))}"
-                alt="${titiEscape(photo.title || 'TITI campus photograph')}"
-                loading="${index<2?'eager':'lazy'}"
-            >
-
+            <img src="${titiEscape(titiSafeImageURL(photo.image_url))}" alt="${titiEscape(photo.title || 'TITI campus photograph')}" loading="${index<2?'eager':'lazy'}">
             <h3>${titiEscape(photo.title || 'TITI Campus Photograph')}</h3>
-
             ${photo.caption ? `<p>${titiEscape(photo.caption)}</p>` : ''}
-
         </a>
-
     `).join('');
 }
 
-/* =========================================================
-   LOAD PUBLISHED GALLERY PHOTOS FROM SUPABASE
-   ========================================================= */
-
+/* LOAD PUBLISHED GALLERY PHOTOS FROM SUPABASE */
 let titiGalleryRequestRunning=false;
 
 async function loadTITIGalleryPhotos(){
-
     if(titiGalleryRequestRunning)return;
-
     titiGalleryRequestRunning=true;
 
     try{
-
-        const endpoint=
-            `${TITI_SUPABASE_URL}/rest/v1/${TITI_GALLERY_TABLE}`+
-            `?select=id,title,caption,image_url,display_order,created_at`+
-            `&is_active=eq.true`+
-            `&order=display_order.asc,created_at.desc`;
-
-        const response=await fetch(endpoint,{
-            method:'GET',
-            headers:{
-                'apikey':TITI_SUPABASE_KEY,
-                'Accept':'application/json'
-            },
-            cache:'no-store'
-        });
+        const endpoint=`${TITI_SUPABASE_URL}/rest/v1/${TITI_GALLERY_TABLE}?select=id,title,caption,image_url,display_order,created_at&is_active=eq.true&order=display_order.asc,created_at.desc`;
+        const response=await fetch(endpoint,{method:'GET',headers:{'apikey':TITI_SUPABASE_KEY,'Accept':'application/json'},cache:'no-store'});
 
         if(!response.ok){
-
             let message='Gallery photographs could not be retrieved.';
-
             try{
                 const errorData=await response.json();
                 message=errorData.message || errorData.error || message;
             }catch(error){}
-
             throw new Error(`HTTP ${response.status}: ${message}`);
         }
 
         const images=await response.json();
-
-        if(!Array.isArray(images)){
-            throw new Error('Unexpected gallery information received.');
-        }
-
-        /* Gallery images appear only in the Campus Gallery section. */
+        if(!Array.isArray(images))throw new Error('Unexpected gallery information received.');
         titiDisplayHomepageGallery(images);
-
         console.log('TITI published gallery photographs loaded:',images.length);
-
     }catch(error){
-
         console.error('TITI gallery connection error:',error);
-
     }finally{
-
         titiGalleryRequestRunning=false;
-
     }
 }
 
-/* =========================================================
-   MOBILE NAVIGATION
-   ========================================================= */
-
+/* MOBILE NAVIGATION */
 const menuToggle=document.getElementById('menuToggle');
 const mainNav=document.getElementById('mainNav');
 
 menuToggle.addEventListener('click',()=>{
-
     mainNav.classList.toggle('open');
-
     const isOpen=mainNav.classList.contains('open');
-
     menuToggle.setAttribute('aria-expanded',isOpen);
     menuToggle.setAttribute('aria-label',isOpen?'Close navigation':'Open navigation');
-
 });
 
-/* =========================================================
-   DROPDOWN MENUS
-   ========================================================= */
-
+/* DROPDOWN MENUS */
 const aboutMenu=document.getElementById('aboutMenu');
 const aboutToggle=document.getElementById('aboutToggle');
-
 const programmeMenu=document.getElementById('programmeMenu');
 const programmeToggle=document.getElementById('programmeToggle');
-
 const admissionsMenu=document.getElementById('admissionsMenu');
 const admissionsToggle=document.getElementById('admissionsToggle');
-
 const newsMenu=document.getElementById('newsMenu');
 const newsToggle=document.getElementById('newsToggle');
 
@@ -1711,102 +1023,68 @@ aboutToggle.addEventListener('click',()=>{
     aboutMenu.classList.toggle('open');
     aboutToggle.setAttribute('aria-expanded',aboutMenu.classList.contains('open'));
 });
-
 programmeToggle.addEventListener('click',()=>{
     programmeMenu.classList.toggle('open');
     programmeToggle.setAttribute('aria-expanded',programmeMenu.classList.contains('open'));
 });
-
 admissionsToggle.addEventListener('click',()=>{
     admissionsMenu.classList.toggle('open');
     admissionsToggle.setAttribute('aria-expanded',admissionsMenu.classList.contains('open'));
 });
-
 newsToggle.addEventListener('click',()=>{
     newsMenu.classList.toggle('open');
     newsToggle.setAttribute('aria-expanded',newsMenu.classList.contains('open'));
 });
 
-/* =========================================================
-   CLOSE MENUS AFTER LINK SELECTION
-   ========================================================= */
-
+/* CLOSE MENUS AFTER LINK SELECTION */
 document.querySelectorAll('#mainNav a').forEach(link=>{
-
     link.addEventListener('click',()=>{
-
         mainNav.classList.remove('open');
-
         programmeMenu.classList.remove('open');
         admissionsMenu.classList.remove('open');
         aboutMenu.classList.remove('open');
         newsMenu.classList.remove('open');
-
         menuToggle.setAttribute('aria-expanded','false');
         menuToggle.setAttribute('aria-label','Open navigation');
-
         programmeToggle.setAttribute('aria-expanded','false');
         admissionsToggle.setAttribute('aria-expanded','false');
         aboutToggle.setAttribute('aria-expanded','false');
         newsToggle.setAttribute('aria-expanded','false');
-
     });
-
 });
 
-/* =========================================================
-   CLOSE DROPDOWNS WHEN CLICKING OUTSIDE
-   ========================================================= */
-
+/* CLOSE DROPDOWNS WHEN CLICKING OUTSIDE */
 document.addEventListener('click',event=>{
-
     if(!programmeMenu.contains(event.target)){
         programmeMenu.classList.remove('open');
         programmeToggle.setAttribute('aria-expanded','false');
     }
-
     if(!admissionsMenu.contains(event.target)){
         admissionsMenu.classList.remove('open');
         admissionsToggle.setAttribute('aria-expanded','false');
     }
-
     if(!aboutMenu.contains(event.target)){
         aboutMenu.classList.remove('open');
         aboutToggle.setAttribute('aria-expanded','false');
     }
-
     if(!newsMenu.contains(event.target)){
         newsMenu.classList.remove('open');
         newsToggle.setAttribute('aria-expanded','false');
     }
-
 });
 
-/* =========================================================
-   COPYRIGHT YEAR
-   ========================================================= */
-
+/* COPYRIGHT YEAR */
 document.getElementById('footer-year').textContent=new Date().getFullYear();
 
-/* =========================================================
-   START HOMEPAGE
-   ========================================================= */
-
-/* Show original photos immediately while Supabase is loading. */
+/* START HOMEPAGE */
 titiStartHomepageSlideshow();
-
-/* Load dashboard-managed homepage slides. */
 loadTITIHomepageSlides();
-
-/* Load existing programme and gallery content. */
 loadTITIProgrammes();
 loadTITIGalleryPhotos();
 
-/* Refresh published content every 60 seconds. */
 setInterval(loadTITIHomepageSlides,60000);
 setInterval(loadTITIGalleryPhotos,60000);
 setInterval(loadTITIProgrammes,60000);
-
 </script>
 
 </body>
