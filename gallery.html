@@ -3,7 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Photo Gallery | Tahidi International Training Institute</title>
+
+<title>Photo Gallery | Tahidi International Training Institute (TITI)</title>
+<meta name="description" content="Explore the campus, learning environment, institutional activities, events and memorable moments at Tahidi International Training Institute (TITI), Busia, Uganda.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Tahidi International Training Institute">
+<meta name="theme-color" content="#7A1220">
+
+<link rel="canonical" href="https://www.titi.ac.ug/gallery.html">
+
+<link rel="icon" type="image/png" sizes="48x48" href="https://www.titi.ac.ug/BYE.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://www.titi.ac.ug/BYE.png">
+<link rel="apple-touch-icon" href="https://www.titi.ac.ug/BYE.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tahidi International Training Institute">
+<meta property="og:title" content="Photo Gallery | Tahidi International Training Institute (TITI)">
+<meta property="og:description" content="Discover the campus, learning environment, institutional activities and memorable moments from Tahidi International Training Institute in Busia, Uganda.">
+<meta property="og:url" content="https://www.titi.ac.ug/gallery.html">
+<meta property="og:image" content="https://www.titi.ac.ug/BYE.png">
+<meta property="og:image:alt" content="Tahidi International Training Institute official logo">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Photo Gallery | TITI">
+<meta name="twitter:description" content="Explore campus life, events and activities at Tahidi International Training Institute, Busia, Uganda.">
+<meta name="twitter:image" content="https://www.titi.ac.ug/BYE.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "Tahidi International Training Institute",
+  "alternateName": "TITI",
+  "url": "https://www.titi.ac.ug/",
+  "logo": "https://www.titi.ac.ug/BYE.png",
+  "image": "https://www.titi.ac.ug/BYE.png",
+  "description": "Tahidi International Training Institute provides quality education and professional training in Nangwe, Busia, Uganda.",
+  "telephone": "+256776433303",
+  "email": "tahidiinternationalinstitute@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nangwe, near Bilal High School",
+    "addressLocality": "Busia",
+    "addressCountry": "UG"
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,10 +73,16 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
 body {
     font-family: 'Jost', sans-serif;
     background: var(--light);
     color: var(--text);
+    line-height: 1.7;
 }
 
 a {
@@ -39,39 +90,67 @@ a {
     color: inherit;
 }
 
+img {
+    max-width: 100%;
+}
+
+button {
+    font-family: 'Jost', sans-serif;
+}
+
+/* TITI HEADER */
+
 .site-header {
-    background: var(--white);
-    border-bottom: 3px solid var(--gold);
-    box-shadow: 0 3px 15px rgba(0,0,0,.07);
+    background: #FFFFFF;
+    border-bottom: 3px solid var(--maroon);
+    box-shadow: 0 4px 18px rgba(0,0,0,.07);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .header-inner {
-    max-width: 1200px;
+    width: min(1500px, 94%);
     margin: auto;
-    min-height: 90px;
-    padding: 12px 22px;
+    min-height: 94px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
+    gap: 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-shrink: 0;
 }
 
 .brand img {
-    width: 170px;
-    max-height: 72px;
+    width: 145px;
+    height: 78px;
     object-fit: contain;
+    object-position: center;
+    display: block;
 }
 
 .navigation {
     display: flex;
     align-items: center;
-    gap: 28px;
+    justify-content: space-between;
+    gap: clamp(9px, 1.2vw, 19px);
+    flex: 1;
+    min-width: 0;
+    margin-left: auto;
 }
 
 .navigation a {
-    color: var(--navy-dark);
-    font-size: 16px;
-    font-weight: 600;
+    color: #111;
+    font-size: clamp(11px, .91vw, 14px);
+    font-weight: 800;
+    letter-spacing: .15px;
+    text-transform: uppercase;
+    white-space: nowrap;
     transition: .25s;
 }
 
@@ -83,14 +162,28 @@ a {
 .navigation .home-link {
     background: var(--maroon);
     color: white;
-    padding: 10px 19px;
-    border-radius: 5px;
+    padding: 10px 14px;
+    border-radius: 4px;
+    border: 1px solid var(--maroon);
 }
 
 .navigation .home-link:hover {
-    background: var(--navy);
-    color: white;
+    background: white;
+    color: var(--maroon);
 }
+
+.menu-toggle {
+    display: none;
+    background: var(--maroon);
+    color: white;
+    border: 1px solid var(--maroon);
+    border-radius: 4px;
+    padding: 8px 13px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* GALLERY HERO */
 
 .hero {
     background: linear-gradient(110deg, rgba(9,27,61,.97), rgba(15,42,94,.91));
@@ -112,6 +205,7 @@ a {
     font-size: clamp(32px, 5vw, 48px);
     font-weight: 800;
     margin-bottom: 12px;
+    line-height: 1.2;
 }
 
 .hero p {
@@ -121,6 +215,8 @@ a {
     line-height: 1.7;
     color: #e5eaf3;
 }
+
+/* GALLERY SECTION */
 
 .gallery-section {
     max-width: 1200px;
@@ -151,6 +247,8 @@ a {
     color: var(--muted);
     font-size: 16px;
 }
+
+/* GALLERY GRID */
 
 .gallery-grid {
     display: grid;
@@ -210,48 +308,72 @@ a {
     color: var(--maroon);
 }
 
+/* TITI FOOTER */
+
 .site-footer {
     background: var(--navy-dark);
     color: white;
     margin-top: 70px;
-    padding: 38px 20px 22px;
-    border-top: 5px solid var(--gold);
+    padding: 48px 20px 22px;
+    border-top: 4px solid var(--maroon);
 }
 
 .footer-inner {
     max-width: 1200px;
     margin: auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 35px;
 }
 
 .footer-inner h3 {
     color: var(--gold);
     font-size: 19px;
-    margin-bottom: 7px;
+    margin-bottom: 12px;
+    font-weight: 800;
 }
 
 .footer-inner p {
     color: #dce3ef;
     line-height: 1.7;
+    font-size: 13px;
+    margin-bottom: 12px;
 }
 
 .footer-links {
     display: flex;
-    gap: 22px;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 8px;
 }
 
 .footer-links a {
     color: white;
     font-weight: 600;
+    font-size: 13px;
 }
 
 .footer-links a:hover {
     color: var(--gold);
+}
+
+.footer-contact-link {
+    overflow-wrap: anywhere;
+}
+
+.footer-apply {
+    display: inline-block;
+    background: var(--maroon);
+    color: #fff;
+    padding: 10px 17px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 800;
+    margin-top: 5px;
+}
+
+.footer-apply:hover {
+    background: var(--gold);
+    color: var(--navy-dark);
 }
 
 .copyright {
@@ -261,10 +383,15 @@ a {
     border-top: 1px solid rgba(255,255,255,.17);
     text-align: center;
     color: #cbd3df;
-    font-size: 14px;
+    font-size: 12px;
 }
 
-/* Enlarged photograph viewer */
+.copyright strong {
+    color: var(--gold);
+}
+
+/* ENLARGED PHOTOGRAPH VIEWER */
+
 .lightbox {
     display: none;
     position: fixed;
@@ -311,22 +438,111 @@ a {
     line-height: 1;
 }
 
+/* TABLET */
+
+@media(max-width: 1100px) {
+    .header-inner {
+        width: 96%;
+        gap: 12px;
+    }
+
+    .brand img {
+        width: 115px;
+        height: 68px;
+    }
+
+    .navigation {
+        gap: 10px;
+    }
+
+    .navigation a {
+        font-size: 11px;
+    }
+
+    .navigation .home-link {
+        padding: 8px 10px;
+    }
+}
+
+/* MOBILE NAVIGATION */
+
 @media(max-width: 850px) {
+    .header-inner {
+        width: 94%;
+        min-height: 88px;
+        padding: 8px 0;
+        justify-content: space-between;
+    }
+
+    .brand img {
+        width: 145px;
+        height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        background: #FFFFFF;
+        padding: 12px 5% 18px;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0;
+        box-shadow: 0 8px 18px rgba(0,0,0,.15);
+        border-top: 1px solid var(--border);
+        max-height: calc(100vh - 88px);
+        overflow-y: auto;
+    }
+
+    .navigation.open {
+        display: flex;
+    }
+
+    .navigation a {
+        display: block;
+        width: 100%;
+        padding: 12px 8px;
+        border-bottom: 1px solid #edf0f4;
+        font-size: 14px;
+    }
+
+    .navigation .home-link {
+        background: transparent;
+        color: #111;
+        border: 0;
+        border-radius: 0;
+        padding: 12px 8px;
+    }
+
+    .navigation .home-link:hover {
+        color: var(--maroon);
+        background: transparent;
+    }
+
+    .navigation a.active {
+        color: var(--maroon);
+    }
+
     .gallery-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .header-inner {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .navigation {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 17px;
+    .footer-inner {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px;
     }
 }
+
+/* SMALL MOBILE */
 
 @media(max-width: 550px) {
     .gallery-grid {
@@ -341,20 +557,72 @@ a {
         padding: 48px 17px;
     }
 
+    .hero .eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .gallery-section {
+        margin: 35px auto;
+        padding: 0 17px;
+    }
+
     .section-heading h2 {
         font-size: 27px;
     }
 
-    .navigation {
-        gap: 13px;
-    }
-
-    .navigation a {
+    .section-heading p {
         font-size: 14px;
     }
 
     .brand img {
-        width: 145px;
+        width: 125px;
+        height: 65px;
+    }
+
+    .header-inner {
+        min-height: 78px;
+    }
+
+    .navigation {
+        max-height: calc(100vh - 78px);
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .site-footer {
+        margin-top: 45px;
+        padding-top: 38px;
+    }
+
+    .lightbox {
+        padding: 12px;
+    }
+
+    .lightbox-caption {
+        font-size: 14px;
+    }
+
+    .lightbox-close {
+        top: 10px;
+        right: 17px;
+    }
+}
+
+@media(max-width: 360px) {
+    .brand img {
+        width: 115px;
     }
 }
 </style>
@@ -364,21 +632,36 @@ a {
 
 <header class="site-header">
     <div class="header-inner">
-        <a class="brand" href="index.html">
-            <img src="BYE.png" alt="Tahidi International Training Institute">
+
+        <a class="brand" href="https://www.titi.ac.ug/index.html">
+            <img
+                src="https://www.titi.ac.ug/BYE.png"
+                alt="Tahidi International Training Institute Official Logo">
         </a>
 
-        <nav class="navigation">
-            <a class="home-link" href="index.html">HOME</a>
-            <a class="active" href="gallery.html">GALLERY</a>
-            <a href="index.html#contact">CONTACT</a>
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="navigation" id="mainNav">
+            <a class="home-link" href="https://www.titi.ac.ug/index.html">HOME</a>
+            <a class="active" href="https://www.titi.ac.ug/gallery.html">GALLERY</a>
+            <a href="https://www.titi.ac.ug/contacts.html">CONTACT</a>
         </nav>
+
     </div>
 </header>
 
 <section class="hero">
     <div class="eyebrow">TAHIDI INTERNATIONAL TRAINING INSTITUTE</div>
+
     <h1>Our Photo Gallery</h1>
+
     <p>
         Discover our campus, learning environment, institutional activities
         and memorable moments through the TITI photo gallery.
@@ -386,46 +669,121 @@ a {
 </section>
 
 <main class="gallery-section">
+
     <div class="section-heading">
         <div class="small-title">Campus Life • Events • Activities</div>
+
         <h2>Explore Our Gallery</h2>
-        <p>A collection of moments from Tahidi International Training Institute.</p>
+
+        <p>
+            A collection of moments from Tahidi International Training Institute.
+        </p>
     </div>
 
     <div class="gallery-grid" id="galleryGrid">
         <div class="gallery-status">Loading gallery photographs...</div>
     </div>
+
 </main>
 
 <footer class="site-footer">
+
     <div class="footer-inner">
+
         <div>
             <h3>TAHIDI INTERNATIONAL TRAINING INSTITUTE</h3>
-            <p>Professional Training for a Better Future.</p>
+
+            <p><strong>BREAKING THE LIMITS</strong></p>
+
+            <p>
+                Committed to quality education, practical skills and professional
+                training that prepares learners for opportunities in the world of work.
+            </p>
+
+            <p>
+                <strong>Our Location:</strong><br>
+                Nangwe, near Bilal High School,<br>
+                Busia, Uganda.
+            </p>
         </div>
 
-        <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="gallery.html">Gallery</a>
-            <a href="index.html#contact">Contact Us</a>
+        <div>
+            <h3>Explore TITI</h3>
+
+            <div class="footer-links">
+                <a href="https://www.titi.ac.ug/index.html">Home</a>
+                <a href="https://www.titi.ac.ug/about.html">About Our Institute</a>
+                <a href="https://www.titi.ac.ug/apply.html">Admissions</a>
+                <a href="https://www.titi.ac.ug/notices.html">Notices</a>
+                <a href="https://www.titi.ac.ug/news.html">Institutional News</a>
+                <a href="https://www.titi.ac.ug/gallery.html">Gallery</a>
+                <a href="https://www.titi.ac.ug/contacts.html">Contact Us</a>
+            </div>
         </div>
+
+        <div>
+            <h3>Contact Information</h3>
+
+            <p>
+                <strong>Institution:</strong><br>
+                Tahidi International Training Institute
+            </p>
+
+            <p>
+                <strong>Telephone:</strong><br>
+                <a class="footer-contact-link" href="tel:+256776433303">+256776433303</a>
+            </p>
+
+            <p>
+                <strong>Email:</strong><br>
+                <a class="footer-contact-link" href="mailto:tahidiinternationalinstitute@gmail.com">
+                    tahidiinternationalinstitute@gmail.com
+                </a>
+            </p>
+
+            <p>
+                <strong>Website:</strong><br>
+                <a href="https://www.titi.ac.ug/">www.titi.ac.ug</a>
+            </p>
+
+            <a href="https://www.titi.ac.ug/apply.html#online-application" class="footer-apply">
+                Apply Now
+            </a>
+        </div>
+
     </div>
 
     <div class="copyright">
-        © <span id="year"></span> Tahidi International Training Institute. All Rights Reserved.
+        © <span id="year"></span>
+        <strong>Tahidi International Training Institute.</strong>
+        All Rights Reserved.
     </div>
+
 </footer>
 
 <div class="lightbox" id="lightbox" aria-hidden="true">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close viewer">&times;</button>
+
+    <button
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Close viewer"
+        type="button">
+        &times;
+    </button>
+
     <div class="lightbox-content">
         <img id="lightboxImage" src="" alt="">
         <div class="lightbox-caption" id="lightboxCaption"></div>
     </div>
+
 </div>
 
 <script>
+
+/* TITI SUPABASE GALLERY CONNECTION - PRESERVED */
+
 const TITI_SUPABASE_URL = 'https://jlmbiauilmajuvrnuaul.supabase.co';
+
 const TITI_SUPABASE_KEY = 'sb_publishable_b3g7gWtSGVtI5lCyCR5LxA_KjFXh08W';
 
 const GALLERY_ENDPOINT =
@@ -440,6 +798,8 @@ const lightbox = document.getElementById('lightbox');
 const lightboxImage = document.getElementById('lightboxImage');
 const lightboxCaption = document.getElementById('lightboxCaption');
 
+/* HTML SECURITY */
+
 function escapeHTML(value) {
     return String(value ?? '').replace(/[&<>"']/g, character => ({
         '&': '&amp;',
@@ -450,45 +810,74 @@ function escapeHTML(value) {
     })[character]);
 }
 
+/* IMAGE VIEWER */
+
 function openLightbox(imageUrl, title, caption) {
+
     lightboxImage.src = imageUrl;
+
     lightboxImage.alt = title || 'TITI gallery photograph';
-    lightboxCaption.textContent = [title, caption].filter(Boolean).join(' — ');
+
+    lightboxCaption.textContent =
+        [title, caption].filter(Boolean).join(' — ');
+
     lightbox.classList.add('show');
+
     lightbox.setAttribute('aria-hidden', 'false');
+
     document.body.style.overflow = 'hidden';
 }
 
 function closeLightbox() {
+
     lightbox.classList.remove('show');
+
     lightbox.setAttribute('aria-hidden', 'true');
+
     lightboxImage.src = '';
+
     document.body.style.overflow = '';
 }
 
 document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
 
 lightbox.addEventListener('click', function(event) {
-    if (event.target === lightbox) closeLightbox();
+
+    if (event.target === lightbox) {
+        closeLightbox();
+    }
+
 });
 
 document.addEventListener('keydown', function(event) {
-    if (event.key === 'Escape') closeLightbox();
+
+    if (event.key === 'Escape') {
+        closeLightbox();
+    }
+
 });
 
+/* DISPLAY GALLERY PHOTOGRAPHS */
+
 function displayGallery(images) {
+
     if (!images.length) {
+
         galleryGrid.innerHTML =
             '<div class="gallery-status">No published photographs are available at the moment. Please check again soon.</div>';
+
         return;
     }
 
     galleryGrid.innerHTML = images.map((photo, index) => {
+
         const title = photo.title || 'TITI Campus Photograph';
+
         const caption = photo.caption || '';
 
         return `
             <article class="gallery-card">
+
                 <img
                     class="gallery-image"
                     src="${escapeHTML(photo.image_url)}"
@@ -496,60 +885,130 @@ function displayGallery(images) {
                     loading="${index < 3 ? 'eager' : 'lazy'}"
                     data-gallery-index="${index}"
                 >
+
                 <div class="gallery-info">
                     <h3>${escapeHTML(title)}</h3>
                     <p>${escapeHTML(caption)}</p>
                 </div>
+
             </article>
         `;
+
     }).join('');
 
     galleryGrid.querySelectorAll('.gallery-image').forEach((image, index) => {
+
         image.addEventListener('click', () => {
+
             const photo = images[index];
+
             openLightbox(
                 photo.image_url,
                 photo.title || 'TITI Campus Photograph',
                 photo.caption || ''
             );
+
         });
 
         image.addEventListener('error', () => {
+
             image.alt = 'Photograph could not be loaded';
+
         });
+
     });
+
 }
 
+/* LOAD ACTIVE PHOTOGRAPHS FROM SUPABASE */
+
 async function loadGallery() {
+
     try {
+
         const response = await fetch(GALLERY_ENDPOINT, {
+
             method: 'GET',
+
             headers: {
                 'apikey': TITI_SUPABASE_KEY,
                 'Accept': 'application/json'
             },
+
             cache: 'no-store'
+
         });
 
         if (!response.ok) {
+
             throw new Error('Gallery request failed: ' + response.status);
+
         }
 
         const images = await response.json();
+
         displayGallery(images);
+
     } catch (error) {
+
         console.error('TITI Gallery:', error);
+
         galleryGrid.innerHTML =
             '<div class="gallery-status error">We could not load the photographs right now. Please refresh the page or try again later.</div>';
+
     }
+
 }
+
+/* MOBILE NAVIGATION */
+
+const menuToggle = document.getElementById('menuToggle');
+
+const mainNav = document.getElementById('mainNav');
+
+menuToggle.addEventListener('click', () => {
+
+    mainNav.classList.toggle('open');
+
+    const isOpen = mainNav.classList.contains('open');
+
+    menuToggle.setAttribute('aria-expanded', isOpen);
+
+    menuToggle.setAttribute(
+        'aria-label',
+        isOpen ? 'Close navigation' : 'Open navigation'
+    );
+
+});
+
+/* CLOSE MOBILE MENU AFTER SELECTING A LINK */
+
+mainNav.querySelectorAll('a').forEach(link => {
+
+    link.addEventListener('click', () => {
+
+        mainNav.classList.remove('open');
+
+        menuToggle.setAttribute('aria-expanded', 'false');
+
+        menuToggle.setAttribute('aria-label', 'Open navigation');
+
+    });
+
+});
+
+/* FOOTER YEAR */
 
 document.getElementById('year').textContent = new Date().getFullYear();
 
+/* START GALLERY */
+
 loadGallery();
 
-/* Check for newly published photographs every 60 seconds. */
+/* REFRESH GALLERY EVERY 60 SECONDS */
+
 setInterval(loadGallery, 60000);
+
 </script>
 
 </body>
