@@ -7,15 +7,16 @@
 <title>Admissions | Tahidi International Training Institute (TITI)</title>
 
 <meta name="description" content="Explore admissions at Tahidi International Training Institute (TITI), including entry requirements, required documents, January, May and August intakes, fees and online applications in Busia, Uganda.">
-
 <meta name="theme-color" content="#FFFFFF">
 <meta name="robots" content="index, follow">
+
 <link rel="canonical" href="https://www.titi.ac.ug/admissions.html">
 
-<!-- OFFICIAL TITI FAVICON AND LOGO -->
-<link rel="icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
-<link rel="shortcut icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
-<link rel="apple-touch-icon" href="https://www.titi.ac.ug/BYE.png">
+<!-- OFFICIAL TITI LOGO AND FAVICON -->
+<link rel="icon" type="image/png" sizes="any" href="/BYE.png">
+<link rel="shortcut icon" type="image/png" href="/BYE.png">
+<link rel="apple-touch-icon" href="/BYE.png">
+<link rel="preload" as="image" href="/BYE.png">
 
 <!-- SOCIAL SHARING -->
 <meta property="og:type" content="website">
@@ -42,7 +43,9 @@
   "url": "https://www.titi.ac.ug/",
   "logo": {
     "@type": "ImageObject",
-    "url": "https://www.titi.ac.ug/BYE.png"
+    "url": "https://www.titi.ac.ug/BYE.png",
+    "width": 512,
+    "height": 512
   },
   "image": "https://www.titi.ac.ug/BYE.png",
   "description": "Tahidi International Training Institute (TITI) provides education and professional training in Nangwe, Busia, Uganda.",
@@ -85,7 +88,6 @@ button{font-family:'Jost',sans-serif;cursor:pointer}
 .container{width:min(1180px,92%);margin:auto}
 
 /* TOPBAR */
-
 .topbar{
 background:var(--navy-dark);
 color:#fff;
@@ -97,7 +99,6 @@ font-weight:700;
 }
 
 /* HEADER */
-
 header{
 background:#FFFFFF;
 box-shadow:0 4px 18px rgba(0,0,0,.07);
@@ -125,11 +126,15 @@ justify-content:flex-start;
 flex-shrink:0;
 white-space:nowrap;
 margin:0;
+width:145px;
+height:78px;
 }
 
 .brand img{
+display:block;
 width:145px;
 height:78px;
+min-width:145px;
 object-fit:contain;
 object-position:center;
 }
@@ -272,7 +277,6 @@ border-radius:4px;
 }
 
 /* HERO */
-
 .hero{
 background:linear-gradient(115deg,#0B2452 0%,#12366F 55%,#7A1220 100%);
 padding:65px 0 70px;
@@ -328,7 +332,6 @@ transform:translateY(-2px);
 }
 
 /* GENERAL SECTIONS */
-
 section{padding:65px 0}
 
 .section-heading{
@@ -358,7 +361,6 @@ font-size:16px;
 }
 
 /* INTRODUCTION */
-
 .intro-section{background:#fff}
 
 .intro-grid{
@@ -398,7 +400,6 @@ border-radius:4px;
 }
 
 /* ADMISSIONS INFORMATION */
-
 .explore-section{
 background:var(--light);
 border-top:1px solid var(--border);
@@ -490,7 +491,6 @@ white-space:nowrap;
 .apply-banner .primary-btn:hover{background:#fff}
 
 /* INFORMATION DETAIL PAGES */
-
 .detail-view{
 display:none;
 background:#fff;
@@ -646,7 +646,6 @@ margin:12px 10px 0 0;
 .detail-apply:hover{background:var(--navy)}
 
 /* FOOTER */
-
 footer{
 background:var(--navy-dark);
 color:#fff;
@@ -662,6 +661,7 @@ margin-bottom:30px;
 }
 
 .footer-logo{
+display:block;
 width:145px;
 height:78px;
 object-fit:contain;
@@ -716,7 +716,6 @@ color:#c7ceda;
 }
 
 /* TABLET */
-
 @media(min-width:851px) and (max-width:1100px){
 
 .container.header-inner{
@@ -725,9 +724,15 @@ gap:8px;
 min-height:88px;
 }
 
+.brand{
+width:112px;
+height:68px;
+}
+
 .brand img{
 width:112px;
 height:68px;
+min-width:112px;
 }
 
 nav{gap:5px}
@@ -748,11 +753,9 @@ min-width:210px;
 }
 
 .footer-grid{gap:20px}
-
 }
 
 /* MOBILE */
-
 @media(max-width:850px){
 
 .container.header-inner{
@@ -762,9 +765,15 @@ gap:12px;
 justify-content:space-between;
 }
 
+.brand{
+width:145px;
+height:72px;
+}
+
 .brand img{
 width:145px;
 height:72px;
+min-width:145px;
 }
 
 .menu-toggle{
@@ -855,11 +864,9 @@ gap:28px;
 grid-template-columns:1fr 1fr;
 gap:30px;
 }
-
 }
 
 /* SMALL MOBILE */
-
 @media(max-width:560px){
 
 .topbar{
@@ -867,11 +874,17 @@ font-size:11px;
 letter-spacing:.5px;
 }
 
-.header-inner{min-height:78px}
+.container.header-inner{min-height:78px}
+
+.brand{
+width:125px;
+height:65px;
+}
 
 .brand img{
 width:125px;
 height:65px;
+min-width:125px;
 }
 
 nav{max-height:calc(100vh - 78px)}
@@ -929,19 +942,23 @@ border-bottom:1px solid var(--border);
 width:125px;
 height:65px;
 }
-
 }
 
 @media(max-width:360px){
 
-.brand img{
+.brand{
 width:115px;
 height:60px;
 }
 
+.brand img{
+width:115px;
+height:60px;
+min-width:115px;
+}
+
 .hero h1{font-size:29px}
 .row-copy strong{font-size:15px}
-
 }
 </style>
 </head>
@@ -955,8 +972,13 @@ TAHIDI INTERNATIONAL TRAINING INSTITUTE | BREAKING THE LIMITS
 <header>
 <div class="container header-inner">
 
-<a href="index.html" class="brand">
-<img src="BYE.png" alt="Tahidi International Training Institute Logo">
+<a href="index.html" class="brand" aria-label="TITI Home">
+<img
+src="/BYE.png"
+alt="Tahidi International Training Institute Logo"
+width="145"
+height="78"
+>
 </a>
 
 <button class="menu-toggle" id="menuToggle"
@@ -1145,7 +1167,6 @@ Find the information you need to prepare for admission to Tahidi International T
 </div>
 
 <!-- ENTRY REQUIREMENTS -->
-
 <section class="detail-view" id="requirements">
 <div class="container detail-container">
 
@@ -1165,7 +1186,7 @@ Find the information you need to prepare for admission to Tahidi International T
 
 <h3>Diploma Programmes</h3>
 <ul>
-<li>Uganda Advanced Certificate of Education (UACE) with at least <strong>ONE PRINCIPAL PASS AND ONE SUBSIDIARY PASS</strong>, or an equivalent recognised qualification.</li>
+<li>Uganda Advanced Certificate of Education (UACE) with at least <strong>ONE PRINCIPAL PASS</strong>, or an equivalent recognised qualification.</li>
 <li>Applicants may also qualify through other recognised admission routes provided under the applicable regulations.</li>
 </ul>
 
@@ -1225,7 +1246,6 @@ For foreign qualifications, equivalence to UCE or UACE is determined by UNEB, wh
 </section>
 
 <!-- REQUIRED DOCUMENTS -->
-
 <section class="detail-view" id="documents">
 <div class="container detail-container">
 
@@ -1269,7 +1289,6 @@ SUBMIT YOUR APPLICATION →
 </section>
 
 <!-- INTAKES -->
-
 <section class="detail-view" id="intakes">
 <div class="container detail-container">
 
@@ -1332,7 +1351,6 @@ Applicants should confirm programme availability and the applicable admission pe
 </section>
 
 <!-- ADMISSION ENQUIRIES -->
-
 <section class="detail-view" id="enquiries">
 <div class="container detail-container">
 
@@ -1399,7 +1417,6 @@ Applicants are encouraged to confirm programme availability, admission requireme
 </main>
 
 <!-- FOOTER -->
-
 <footer>
 <div class="container">
 
@@ -1407,8 +1424,14 @@ Applicants are encouraged to confirm programme availability, admission requireme
 
 <div class="footer-about">
 
-<a href="index.html">
-<img src="BYE.png" alt="Official Tahidi International Training Institute Logo" class="footer-logo">
+<a href="index.html" aria-label="TITI Home">
+<img
+src="/BYE.png"
+alt="Official Tahidi International Training Institute Logo"
+class="footer-logo"
+width="145"
+height="78"
+>
 </a>
 
 <p>
@@ -1463,19 +1486,15 @@ All Rights Reserved. | BREAKING THE LIMITS
 </footer>
 
 <script>
-
 /* FOOTER YEAR */
-
 document.getElementById('footer-year').textContent =
 new Date().getFullYear();
 
 /* MOBILE NAVIGATION */
-
 const menuToggle = document.getElementById('menuToggle');
 const mainNav = document.getElementById('mainNav');
 
 menuToggle.addEventListener('click', () => {
-
 mainNav.classList.toggle('open');
 
 const isOpen = mainNav.classList.contains('open');
@@ -1487,11 +1506,9 @@ isOpen ? 'Close navigation' : 'Open navigation'
 );
 
 menuToggle.textContent = isOpen ? '✕' : '☰';
-
 });
 
 /* DROPDOWN MENUS */
-
 const aboutMenu = document.getElementById('aboutMenu');
 const aboutToggle = document.getElementById('aboutToggle');
 
@@ -1526,11 +1543,8 @@ admissionsMenu.classList.contains('open')
 });
 
 /* CLOSE MENUS AFTER NAVIGATION */
-
 document.querySelectorAll('#mainNav a').forEach(link => {
-
 link.addEventListener('click', () => {
-
 mainNav.classList.remove('open');
 
 programmeMenu.classList.remove('open');
@@ -1544,15 +1558,11 @@ menuToggle.textContent = '☰';
 programmeToggle.setAttribute('aria-expanded', 'false');
 admissionsToggle.setAttribute('aria-expanded', 'false');
 aboutToggle.setAttribute('aria-expanded', 'false');
-
 });
-
 });
 
 /* CLOSE DROPDOWNS WHEN CLICKING OUTSIDE */
-
 document.addEventListener('click', event => {
-
 if (!programmeMenu.contains(event.target)) {
 programmeMenu.classList.remove('open');
 programmeToggle.setAttribute('aria-expanded', 'false');
@@ -1567,11 +1577,9 @@ if (!aboutMenu.contains(event.target)) {
 aboutMenu.classList.remove('open');
 aboutToggle.setAttribute('aria-expanded', 'false');
 }
-
 });
 
 /* ADMISSIONS INFORMATION NAVIGATION */
-
 const home = document.getElementById('admissionsHome');
 
 const views = [
@@ -1586,7 +1594,6 @@ const validViews = [
 ];
 
 function showHome(push = true) {
-
 views.forEach(view => {
 view.classList.remove('active');
 });
@@ -1601,11 +1608,9 @@ window.scrollTo({
 top: 0,
 behavior: 'smooth'
 });
-
 }
 
 function showView(id, push = true) {
-
 const view = document.getElementById(id);
 
 if (!view || !validViews.includes(id)) {
@@ -1629,41 +1634,28 @@ window.scrollTo({
 top: 0,
 behavior: 'smooth'
 });
-
 }
 
 /* MAIN ADMISSIONS INFORMATION LINKS */
-
 document.querySelectorAll('[data-view-link]').forEach(link => {
-
 link.addEventListener('click', event => {
-
 event.preventDefault();
-
 showView(link.dataset.viewLink);
-
 });
-
 });
 
 /* BACK TO ADMISSIONS BUTTON */
-
 document.querySelectorAll('[data-back]').forEach(button => {
-
 button.addEventListener('click', () => showHome());
-
 });
 
 /* READ URL HASH AND DISPLAY CORRECT SECTION */
-
 function routeHash() {
-
 const id = location.hash.slice(1);
 
 if (validViews.includes(id)) {
 showView(id, false);
 } else {
-
 views.forEach(view => {
 view.classList.remove('active');
 });
@@ -1673,21 +1665,16 @@ home.style.display = 'block';
 if (id === 'admissions' || !id) {
 window.scrollTo(0, 0);
 }
-
 }
-
 }
 
 /* BROWSER NAVIGATION */
-
 window.addEventListener('popstate', routeHash);
 window.addEventListener('hashchange', routeHash);
 window.addEventListener('DOMContentLoaded', routeHash);
 
 /* INITIALISE PAGE */
-
 routeHash();
-
 </script>
 
 </body>
