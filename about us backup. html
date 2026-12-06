@@ -4,8 +4,60 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>About Us | Tahidi International Training Institute</title>
-<meta name="description" content="Discover Tahidi International Training Institute, our institutional background, vision, mission, core values, commitment and location.">
+<title>About Us | Tahidi International Training Institute (TITI)</title>
+
+<meta name="description" content="Discover Tahidi International Training Institute (TITI), our institutional background, vision, mission, core values and commitment to quality education and professional training in Nangwe, Busia, Uganda.">
+
+<meta name="theme-color" content="#FFFFFF">
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://www.titi.ac.ug/about.html">
+
+<!-- OFFICIAL TITI WEBSITE ICON AND LOGO -->
+<link rel="icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
+<link rel="shortcut icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
+<link rel="apple-touch-icon" href="https://www.titi.ac.ug/BYE.png">
+
+<!-- GOOGLE AND SOCIAL SHARING IDENTITY -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tahidi International Training Institute">
+<meta property="og:title" content="About Us | Tahidi International Training Institute (TITI)">
+<meta property="og:description" content="Discover the vision, mission, core values and educational commitment of Tahidi International Training Institute in Busia, Uganda.">
+<meta property="og:url" content="https://www.titi.ac.ug/about.html">
+<meta property="og:image" content="https://www.titi.ac.ug/BYE.png">
+<meta property="og:image:alt" content="Official Tahidi International Training Institute logo">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="About Us | Tahidi International Training Institute (TITI)">
+<meta name="twitter:description" content="Discover Tahidi International Training Institute, its vision, mission and commitment to quality education.">
+<meta name="twitter:image" content="https://www.titi.ac.ug/BYE.png">
+
+<!-- OFFICIAL TITI ORGANISATION INFORMATION -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "@id": "https://www.titi.ac.ug/#organization",
+  "name": "Tahidi International Training Institute",
+  "alternateName": "TITI",
+  "url": "https://www.titi.ac.ug/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.titi.ac.ug/BYE.png"
+  },
+  "image": "https://www.titi.ac.ug/BYE.png",
+  "description": "Tahidi International Training Institute (TITI) is an educational and professional training institution in Nangwe, Busia, Uganda.",
+  "telephone": "+256776433303",
+  "email": "tahidiinternationalinstitute@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Nangwe, near Bilal High School",
+    "addressLocality": "Busia",
+    "addressRegion": "Eastern Region",
+    "addressCountry": "UG"
+  }
+}
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1263,7 +1315,7 @@ section {
                     <div class="symbol">⌂</div>
                     <div>
                         <strong>Location</strong>
-                        <span>Uganda</span>
+                        <span>Nangwe, near Bilal High School, Busia, Uganda</span>
                     </div>
                 </div>
 
@@ -1318,8 +1370,7 @@ section {
                 <div class="contact-icon">☎</div>
                 <h3>Telephone</h3>
                 <p>
-                    Contact the institute through its official
-                    telephone contact.
+                    <a href="tel:+256776433303">+256 776 433303</a>
                 </p>
             </article>
 
@@ -1327,8 +1378,9 @@ section {
                 <div class="contact-icon">✉</div>
                 <h3>Email Enquiries</h3>
                 <p>
-                    Contact the institute for official information
-                    and assistance.
+                    <a href="mailto:tahidiinternationalinstitute@gmail.com">
+                        tahidiinternationalinstitute@gmail.com
+                    </a>
                 </p>
             </article>
 
@@ -1336,8 +1388,7 @@ section {
                 <div class="contact-icon">⌖</div>
                 <h3>Visit Us</h3>
                 <p>
-                    Get in touch with the institute for directions
-                    and visitor information.
+                    Nangwe, near Bilal High School, Busia, Uganda
                 </p>
             </article>
 
@@ -1373,7 +1424,7 @@ section {
 
             <div class="footer-about">
                 <a href="index.html">
-                    <img src="BYE.png" alt="TITI Logo" class="footer-logo">
+                    <img src="BYE.png" alt="Official Tahidi International Training Institute Logo" class="footer-logo">
                 </a>
 
                 <p>
