@@ -12,12 +12,10 @@
 
 <link rel="canonical" href="https://www.titi.ac.ug/">
 
-<!-- OFFICIAL TITI WEBSITE ICON -->
 <link rel="icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
 <link rel="shortcut icon" type="image/png" href="https://www.titi.ac.ug/BYE.png">
 <link rel="apple-touch-icon" href="https://www.titi.ac.ug/BYE.png">
 
-<!-- SOCIAL SHARING IDENTITY -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tahidi International Training Institute">
 <meta property="og:title" content="Tahidi International Training Institute | TITI">
@@ -31,7 +29,6 @@
 <meta name="twitter:description" content="BREAKING THE LIMITS. Quality education and professional training in Busia, Uganda.">
 <meta name="twitter:image" content="https://www.titi.ac.ug/BYE.png">
 
-<!-- OFFICIAL TITI ORGANISATION IDENTITY FOR SEARCH ENGINES -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -220,6 +217,8 @@ section{padding:76px 0}
 .footer-bottom p{font-size:12px;color:#cbd3e1}
 .footer-bottom strong{color:var(--gold)}
 .site-footer,.site-footer *{font-weight:700!important}
+
+/* ORIGINAL RESPONSIVE DESIGN */
 @media(min-width:851px) and (max-width:1100px){
 .container.header-inner{width:96%;gap:8px;min-height:88px}
 .brand img{width:112px;height:68px}
@@ -318,6 +317,179 @@ section{padding:49px 0}
 .programme-card{padding:12px 10px}
 .programme-card h3{font-size:13px}
 .programme-card p{font-size:11px}
+}
+
+/* =====================================================
+   TITI NEW ANIMATED STATISTICS
+   ===================================================== */
+.statistics-section{
+    background:#fff;
+    padding:48px 0;
+    border-bottom:1px solid var(--border);
+}
+.statistics-heading{
+    text-align:center;
+    margin-bottom:28px;
+}
+.statistics-heading h2{
+    color:var(--navy);
+    font-size:clamp(25px,3vw,34px);
+    font-weight:800;
+    margin-bottom:8px;
+}
+.statistics-heading p{
+    color:var(--muted);
+    font-size:16px;
+}
+.statistics-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:17px;
+}
+.stat-card{
+    background:#fff;
+    border:1px solid #E0E6EF;
+    border-bottom:4px solid var(--gold);
+    border-radius:8px;
+    padding:25px 12px;
+    text-align:center;
+    box-shadow:0 5px 18px rgba(10,30,65,.06);
+    transition:transform .25s,box-shadow .25s;
+}
+.stat-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 25px rgba(10,30,65,.12);
+}
+.stat-number{
+    display:block;
+    color:var(--maroon);
+    font-size:clamp(30px,3.5vw,43px);
+    font-weight:800;
+    line-height:1.2;
+    margin-bottom:8px;
+}
+.stat-label{
+    display:block;
+    color:var(--navy);
+    font-size:15px;
+    font-weight:800;
+    line-height:1.4;
+}
+.stat-detail{
+    display:block;
+    color:var(--muted);
+    font-size:13px;
+    margin-top:5px;
+}
+.stat-card:first-child{
+    background:linear-gradient(145deg,#0F2A5E,#091B3D);
+    border-bottom-color:var(--gold);
+}
+.stat-card:first-child .stat-number{color:var(--gold)}
+.stat-card:first-child .stat-label{color:#fff}
+.stat-card:first-child .stat-detail{color:#DCE4F2}
+
+/* LARGER AND MORE READABLE WEBSITE TEXT */
+.topbar{font-size:14px}
+nav a,nav button.nav-link{font-size:clamp(12px,.96vw,15px)}
+.dropdown-arrow{font-size:12px}
+.news-submenu a,.programme-submenu a,.admissions-submenu a,.about-submenu a{font-size:14px}
+.nav-apply{font-size:13px!important}
+.hero .motto{font-size:15px}
+.hero-intro{font-size:clamp(15px,1.6vw,18px)}
+.hero-highlight{font-size:13px}
+.hero-location{font-size:14px}
+.hero-contact a{font-size:13px}
+.titi-slide-caption p{font-size:clamp(14px,1.5vw,18px)}
+.titi-slide-caption a{font-size:13px}
+.section-heading p{font-size:16px}
+.quick-card{font-size:16px}
+.about-text h3{font-size:28px}
+.about-text p{font-size:16px}
+.primary-btn{font-size:15px}
+.programme-column-header h3{font-size:20px}
+.programme-column-header p{font-size:14px}
+.programme-count{font-size:13px}
+.programme-card h3{font-size:16px}
+.programme-card p{font-size:14px}
+.programme-duration{font-size:13px}
+.programme-action{font-size:13px}
+.programme-closed{font-size:12px}
+.programme-loading{font-size:15px}
+.programme-error{font-size:14px;line-height:1.7}
+.programme-empty{font-size:14px}
+.programme-summary{font-size:14px}
+.admissions h2{font-size:34px}
+.admissions p{font-size:16px}
+.application-note{font-size:14px}
+.gallery-card h3{font-size:18px}
+.gallery-card p{font-size:14px}
+.short-course{font-size:16px}
+.course-description{font-size:14px}
+.course-duration{font-size:13px}
+.contact-card h3{font-size:18px}
+.contact-card p{font-size:14px}
+.footer-brand h3{font-size:22px}
+.footer-motto{font-size:13px}
+.footer-brand p,.footer-column p{font-size:14px}
+.footer-column h3{font-size:18px}
+.footer-column a{font-size:14px}
+.footer-bottom p{font-size:13px}
+
+/* RESPONSIVE STATISTICS AND FONT SIZES */
+@media(max-width:850px){
+.statistics-grid{grid-template-columns:repeat(2,1fr)}
+nav>a,nav button.nav-link{font-size:15px}
+.news-menu .news-main-link{font-size:15px}
+.news-submenu a,.programme-submenu a,.admissions-submenu a,.about-submenu a{font-size:14px}
+.programme-column-header h3{font-size:18px}
+.programme-column-header p{font-size:13px}
+.programme-card h3{font-size:16px}
+.programme-card p{font-size:14px}
+.programme-error{font-size:14px}
+.programme-empty{font-size:14px}
+}
+@media(max-width:560px){
+.statistics-section{padding:38px 0}
+.statistics-grid{gap:11px}
+.stat-card{padding:20px 8px}
+.stat-number{font-size:31px}
+.stat-label{font-size:14px}
+.stat-detail{font-size:12px}
+.topbar{font-size:12px}
+.hero-intro{font-size:14px}
+.hero-highlight{font-size:11px}
+.hero-location{font-size:12px}
+.hero-contact a{font-size:12px}
+.titi-slide-caption h2{font-size:22px}
+.titi-slide-caption p{font-size:13px}
+.titi-slide-caption a{font-size:12px}
+.section-heading p{font-size:14px}
+.quick-card{font-size:15px}
+.about-text p{font-size:15px}
+.programme-column-header h3{font-size:17px}
+.programme-column-header p{font-size:13px}
+.programme-count{font-size:12px}
+.programme-card h3{font-size:15px}
+.programme-card p{font-size:13px}
+.programme-duration{font-size:12px}
+.programme-action{font-size:12px}
+.programme-closed{font-size:11px}
+.programme-loading{font-size:14px}
+.programme-error{font-size:13px}
+.programme-empty{font-size:13px}
+.programme-summary{font-size:12px}
+.admissions h2{font-size:27px}
+.admissions p{font-size:14px}
+.application-note{font-size:13px}
+.gallery-card h3{font-size:17px}
+.gallery-card p{font-size:13px}
+.course-description{font-size:13px}
+.contact-card h3{font-size:17px}
+.contact-card p{font-size:13px}
+.footer-brand p,.footer-column p{font-size:14px}
+.footer-column a{font-size:14px}
+.footer-bottom p{font-size:12px}
 }
 </style>
 </head>
@@ -442,6 +614,63 @@ Empowering learners through quality education, practical professional training a
 <a class="quick-card" href="contacts.html">Contact Us</a>
 </div>
 </div>
+
+<!-- SEVEN ANIMATED TITI STATISTICS -->
+<section class="statistics-section" id="titiStatistics">
+<div class="container">
+<div class="statistics-heading">
+<h2>TITI at a Glance</h2>
+<p>Discover our academic programmes and institutional resources.</p>
+<div class="gold-line"></div>
+</div>
+
+<div class="statistics-grid">
+
+<div class="stat-card">
+<span class="stat-number" id="statAcademicProgrammes">0</span>
+<span class="stat-label">Academic Programmes</span>
+<span class="stat-detail">A wide range of learning opportunities</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-number" id="statDiplomas">0</span>
+<span class="stat-label">Diploma Programmes</span>
+<span class="stat-detail">Professional academic qualifications</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-number" id="statCertificates">0</span>
+<span class="stat-label">Certificate Programmes</span>
+<span class="stat-detail">Practical professional training</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-number" id="statShortCourses">0</span>
+<span class="stat-label">Short Courses</span>
+<span class="stat-detail">Skills and professional development</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-number" id="statGalleryPhotos">0</span>
+<span class="stat-label">Campus Photographs</span>
+<span class="stat-detail">Published campus gallery images</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-number" id="statHomepageSlides">0</span>
+<span class="stat-label">Homepage Slides</span>
+<span class="stat-detail">Published homepage presentations</span>
+</div>
+
+<div class="stat-card">
+<span class="stat-number" id="statProgrammeCategories">0</span>
+<span class="stat-label">Programme Categories</span>
+<span class="stat-detail">Diploma, Certificate and Short Courses</span>
+</div>
+
+</div>
+</div>
+</section>
 
 <section id="about">
 <div class="container">
@@ -661,6 +890,47 @@ const TITI_PROGRAMMES_TABLE = 'programmes';
 const TITI_GALLERY_TABLE = 'titi_gallery_images';
 const TITI_HOMEPAGE_SLIDES_TABLE = 'titi_homepage_slides';
 
+/* ANIMATED STATISTICS */
+const titiStatisticAnimations = {};
+
+function titiAnimateStatistic(elementId,target,suffix=''){
+    const element=document.getElementById(elementId);
+    if(!element)return;
+
+    const finalNumber=Math.max(0,Number(target)||0);
+
+    if(titiStatisticAnimations[elementId]){
+        cancelAnimationFrame(titiStatisticAnimations[elementId]);
+    }
+
+    const duration=1500;
+    const startTime=performance.now();
+
+    element.textContent='0'+suffix;
+
+    function animate(currentTime){
+        const elapsed=currentTime-startTime;
+        const progress=Math.min(elapsed/duration,1);
+        const eased=1-Math.pow(1-progress,3);
+        const current=Math.floor(finalNumber*eased);
+
+        element.textContent=current.toLocaleString()+suffix;
+
+        if(progress<1){
+            titiStatisticAnimations[elementId]=requestAnimationFrame(animate);
+        }else{
+            element.textContent=finalNumber.toLocaleString()+suffix;
+            delete titiStatisticAnimations[elementId];
+        }
+    }
+
+    titiStatisticAnimations[elementId]=requestAnimationFrame(animate);
+}
+
+/* START FIXED STATISTICS */
+titiAnimateStatistic('statAcademicProgrammes',30,'+');
+titiAnimateStatistic('statProgrammeCategories',3,'');
+
 /* HTML SECURITY AND URL VALIDATION */
 function titiEscape(value){
     return String(value ?? '').replace(/[&<>"']/g,function(character){
@@ -778,6 +1048,11 @@ async function loadTITIProgrammes(){
         document.getElementById('shortCourseCount').textContent=`${shortCourses.length} Courses`;
         summary.textContent=`Database connected successfully. ${programmes.length} programmes retrieved: ${diplomas.length} Diplomas, ${certificates.length} Certificates and ${shortCourses.length} Short Courses.`;
 
+        /* UPDATE LIVE PROGRAMME STATISTICS */
+        titiAnimateStatistic('statDiplomas',diplomas.length);
+        titiAnimateStatistic('statCertificates',certificates.length);
+        titiAnimateStatistic('statShortCourses',shortCourses.length);
+
         console.log('TITI programmes successfully loaded.',{total:programmes.length,diplomas:diplomas.length,certificates:certificates.length,shortCourses:shortCourses.length});
     }catch(error){
         console.error('TITI programme database error:',error);
@@ -873,6 +1148,7 @@ function titiRestoreFallbackSlides(){
         titiSlideshow.insertBefore(image,caption);
     });
 
+    titiAnimateStatistic('statHomepageSlides',0);
     currentSlide=0;
     titiShowSlideCaption(null);
     titiStartHomepageSlideshow();
@@ -906,11 +1182,16 @@ function titiDisplayAdminSlides(slides){
             image.remove();
             titiHomepageSlides=titiHomepageSlides.filter(item=>item!==slide);
             if(!titiGetSlideImages().length)titiRestoreFallbackSlides();
-            else{currentSlide=0;titiStartHomepageSlideshow();}
+            else{
+                titiAnimateStatistic('statHomepageSlides',titiGetSlideImages().length);
+                currentSlide=0;
+                titiStartHomepageSlideshow();
+            }
         });
         titiSlideshow.insertBefore(image,caption);
     });
 
+    titiAnimateStatistic('statHomepageSlides',validSlides.length);
     currentSlide=0;
     titiStartHomepageSlideshow();
     console.log('TITI homepage slides loaded:',validSlides.length);
@@ -957,6 +1238,10 @@ function titiDisplayHomepageGallery(images){
     const gallery=document.getElementById('homepageGalleryGrid');
     if(!gallery || !images.length)return;
     const validImages=images.filter(photo=>titiSafeImageURL(photo.image_url));
+
+    /* UPDATE THE LIVE PHOTO STATISTIC */
+    titiAnimateStatistic('statGalleryPhotos',validImages.length);
+
     if(!validImages.length)return;
 
     gallery.innerHTML=validImages.map((photo,index)=>`
