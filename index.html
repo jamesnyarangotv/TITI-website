@@ -109,6 +109,65 @@ nav button.nav-link{border:0;background:transparent;cursor:pointer;display:flex;
 .nav-apply{background:var(--maroon);color:#fff!important;padding:10px 12px!important;border-radius:4px;font-size:12px!important;font-weight:800;margin-left:2px;border:1px solid var(--maroon)}
 .nav-apply:hover{background:#fff;color:var(--maroon)!important}
 .menu-toggle{display:none;border:1px solid var(--maroon);background:var(--maroon);color:#fff;padding:8px 13px;font-size:22px;cursor:pointer;border-radius:4px}
+
+/* NEW CONTINUOUS PROMOTIONAL MOVING STRIP */
+.titi-promo-strip{
+    width:100%;
+    overflow:hidden;
+    background:var(--navy-dark);
+    border-bottom:3px solid var(--gold);
+    color:#fff;
+    position:relative;
+    z-index:5;
+    padding:12px 0;
+}
+.titi-promo-track{
+    display:flex;
+    width:max-content;
+    animation:titiPromoMove 32s linear infinite;
+    will-change:transform;
+}
+.titi-promo-group{
+    display:flex;
+    align-items:center;
+    flex-shrink:0;
+}
+.titi-promo-item{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:0 34px;
+    font-size:16px;
+    line-height:1.5;
+    font-weight:800;
+    letter-spacing:.35px;
+    white-space:nowrap;
+}
+.titi-promo-item strong{
+    color:var(--gold);
+    font-weight:800;
+}
+.titi-promo-dot{
+    color:var(--gold);
+    font-size:21px;
+    line-height:1;
+}
+.titi-promo-strip:hover .titi-promo-track{
+    animation-play-state:paused;
+}
+@keyframes titiPromoMove{
+    from{transform:translateX(0)}
+    to{transform:translateX(-50%)}
+}
+@media(max-width:560px){
+    .titi-promo-strip{padding:10px 0}
+    .titi-promo-track{animation-duration:25s}
+    .titi-promo-item{font-size:13px;padding:0 21px;gap:7px}
+}
+@media(prefers-reduced-motion:reduce){
+    .titi-promo-track{animation:none}
+}
+
 .hero{background:linear-gradient(115deg,#0B2452 0%,#12366F 55%,#7A1220 100%);padding:48px 0 0;color:#fff;text-align:center}
 .hero .container{padding-bottom:30px}
 .hero h2{font-size:clamp(27px,4vw,45px);font-weight:800;line-height:1.2;margin-bottom:12px}
@@ -319,9 +378,7 @@ section{padding:49px 0}
 .programme-card p{font-size:11px}
 }
 
-/* =====================================================
-   TITI NEW ANIMATED STATISTICS
-   ===================================================== */
+/* TITI NEW ANIMATED STATISTICS */
 .statistics-section{
     background:#fff;
     padding:48px 0;
@@ -571,6 +628,35 @@ ADMISSIONS <span class="dropdown-arrow">▼</span>
 </nav>
 </div>
 </header>
+
+<!-- NEW MOVING PROMOTIONAL MESSAGES -->
+<div class="titi-promo-strip" aria-label="TITI institute information">
+    <div class="titi-promo-track">
+
+        <div class="titi-promo-group">
+            <span class="titi-promo-item"><strong>www.titi.ac.ug</strong></span>
+            <span class="titi-promo-dot">◆</span>
+            <span class="titi-promo-item">📍 LOCATION: Busia, near Bilal High School, Uganda</span>
+            <span class="titi-promo-dot">◆</span>
+            <span class="titi-promo-item"><strong>30+ Academic Programmes</strong></span>
+            <span class="titi-promo-dot">◆</span>
+            <span class="titi-promo-item"><strong>100+ Practical Skills</strong></span>
+            <span class="titi-promo-dot">◆</span>
+        </div>
+
+        <div class="titi-promo-group" aria-hidden="true">
+            <span class="titi-promo-item"><strong>www.titi.ac.ug</strong></span>
+            <span class="titi-promo-dot">◆</span>
+            <span class="titi-promo-item">📍 LOCATION: Busia, near Bilal High School, Uganda</span>
+            <span class="titi-promo-dot">◆</span>
+            <span class="titi-promo-item"><strong>30+ Academic Programmes</strong></span>
+            <span class="titi-promo-dot">◆</span>
+            <span class="titi-promo-item"><strong>100+ Practical Skills</strong></span>
+            <span class="titi-promo-dot">◆</span>
+        </div>
+
+    </div>
+</div>
 
 <main>
 
@@ -885,7 +971,7 @@ Empowering learners through quality education, practical professional training a
 <script>
 /* TITI SUPABASE CONFIGURATION */
 const TITI_SUPABASE_URL = 'https://jlmbiauilmajuvrnuaul.supabase.co';
-const TITI_SUPABASE_KEY = 'sb_publishable_b3g7gWtSGVtI5lCyCR5LxA_KjFXh08W';
+const TITI_SUPABASE_KEY = 'sb_publishable_b3g7wGtSGVtI5lCyCR5LxA_KjFXh08W';
 const TITI_PROGRAMMES_TABLE = 'programmes';
 const TITI_GALLERY_TABLE = 'titi_gallery_images';
 const TITI_HOMEPAGE_SLIDES_TABLE = 'titi_homepage_slides';
